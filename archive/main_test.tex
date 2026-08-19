@@ -1,0 +1,20 @@
+\documentclass[candidacy,phd,final,noacknowledgments,nodedication]{UTRGVthesis}
+\usepackage{setspace}
+\usepackage{lipsum} % for filler text
+\usepackage{etoolbox}
+\usepackage[english]{babel}
+\usepackage[sort&compress,numbers]{natbib}
+
+
+\begin{document}
+\doublespacing
+\chapter{Test Chapter}
+\lipsum[1]
+\citet{Doppel_2021, Harris_1981}
+
+% \bibliographystyle{siam}
+\bibliographystyle{plainnat} % this style shows doi
+% \bibliographystyle{plain}
+\bibliography{sections/bibliography}
+
+\end{document}

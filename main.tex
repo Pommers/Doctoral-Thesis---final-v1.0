@@ -1,0 +1,113 @@
+%\documentclass[masters,draft]{UTRGVthesis}
+\documentclass[phd,final]{UTRGVthesis}
+% \usepackage[backend=biber, style=numeric, sorting=nyt, maxnames=3, minnames=1]{biblatex}
+% \addbibresource{
+%     sections/bibliography,
+%     sections/bibliography/Paper_1_references
+% }  % Adjust to your actual .bib file
+%\documentclass[masters,final, nodedication, noacknowledgments]{UTRGVthesis}
+% The following class options are available
+%
+%   masters   : Produces the masters thesis preliminary pages
+%   phd   : Produces the phd dissertation preliminary pages
+%   draft : draft version (does not calculate hyperlinks)
+%   final : 
+%   candidacy : does not include LOT and LOF
+%   noacknowledgments : Removes the acknowledgments page - remove this to include
+%   nodedication: Removes the dedication page
+%   nodeclaration: Removes the declaration page
+
+\input{preamble/packages}
+\input{preamble/macros}
+\input{preamble/settings}
+\input{preamble/variables} % imports the variables.tex file from the preamble directory, which includes variables used throughout the text
+\input{preamble/acronyms-glossary}
+\input{preamble/quotes}
+\input{preamble/bib_alias}
+
+\Abstract{%
+    \input{sections/abstract}
+}
+
+\Dedication{%
+    \input{sections/dedication}
+}
+
+\Acknowledgments{%
+    \input{sections/acknowledgments}
+}
+
+\BiographicalSketch{%
+    \input{sections/biographical}
+}
+
+\AtBeginDocument{%
+    \ExecuteBibliographyOptions{maxbibnames=3,maxcitenames=3}%
+    \DeclareNameAlias{author}{family-given}% all authors: Family, G.
+    \DeclareNameAlias{editor}{family-given}% editors too, just in case
+    \DeclareNameAlias{translator}{family-given}% optional
+    \glsresetall
+}
+
+\begin{document}
+
+\frontmatter
+% \renewcommand{\contentsname}{TABLE OF CONTENTS\vspace{-0.20in}}
+% \renewcommand\listfigurename{LIST OF FIGURES\vspace{-0.20in}}
+% \renewcommand\listtablename{LIST OF TABLES\vspace{-0.20in}}
+% \renewcommand{\bibname}{REFERENCES}
+% \renewcommand{\chaptername}{CHAPTER}
+\settitles
+\makepreliminarypages{}
+
+% \tableofcontents
+
+% \doublespacing{}
+
+% \listoftables
+% \listoffigures
+\glsresetall
+\mainmatter{
+    \hypersetup{
+      linkcolor=linkblue,
+      citecolor=citegreen,
+      urlcolor=urlpurple
+    } % change from 'black font' to custom colors after rendering of the front pages.
+    \input{chapters/1. introduction}
+    \input{chapters/2. Paper_1}
+    \input{chapters/3. Paper_2}
+    \input{chapters/4. Paper_3}
+    \input{chapters/5. discussion}
+    \input{chapters/6. conclusions}
+}
+
+% \bibliographystyle{siam}
+% \bibliographystyle{plainnat} % this style shows doi
+% \bibliographystyle{plain}
+% \bibliography{sections/bibliography,sections/bibliography/Paper_1_references}
+% \cleardoublepage
+% \phantomsection
+% \addcontentsline{toc}{chapter}{\bibname} % 
+% \printbibliography[title={\bibname}]
+
+\references
+
+\appendix
+\input{appendices/a. acronyms}
+\input{appendices/b. glossary}
+\input{appendices/c. mw cluster obs}
+\input{appendices/d. hydrosim}
+\input{appendices/e. ucd channels}
+
+% \chapter{Abbreviations, Acronyms and Initialisms}
+% % \printglossary[type=\acronymtype, title={Galaxy Types / Stellar Associations}]
+% % \glsaddall[types={galtype,asttype}]
+
+% \printnoidxglossary[type=galtype, title={Galaxy Types / Stellar Associations}]
+% \printnoidxglossary[type=asttype, title={Astrophysical Concepts \& Techniques}]
+% \printnoidxglossary[type=mistype, title={Missions / Facilities}]
+% \printnoidxglossary[type=othertype, title={Miscellaneous}]
+
+\biographypage{}
+
+\end{document}

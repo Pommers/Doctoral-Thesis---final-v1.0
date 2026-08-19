@@ -1,0 +1,44 @@
+\listfiles
+\documentclass{article}
+
+\usepackage[colorlinks]{hyperref}
+\usepackage[acronym,nonumberlist]{glossaries}
+% \usepackage{glossary-extra}
+
+% --- custom glossary types (unique extensions!) ---
+\newglossary[gtx]{galtype}{gtl}{gts}{Galaxy Types / Stellar Associations}
+\newglossary[atx]{asttype}{atl}{ats}{Astrophysical Concepts \& Techniques}
+
+% Use the no-index variant (no makeglossaries needed)
+\makenoidxglossaries
+
+% Use section-level headings for the lists
+\renewcommand*{\glossarysection}[2][]{%
+  \section*{#2}%
+}
+
+% --- entries ---
+
+% Galaxy types / stellar associations
+\newacronym[type=galtype,plural=BCGs]{bcg}{BCG}{Brightest Cluster Galaxy}
+\newacronym[type=galtype]{ucd}{UCD}{ultra-compact dwarf}
+
+% Astrophysical concepts & techniques
+\newacronym[type=asttype]{gcs}{GCS}{globular cluster system}
+\newacronym[type=asttype]{icm}{ICM}{intracluster medium}
+
+\begin{document}
+
+Some text with \gls{bcg}, \gls{ucd}, \gls{gcs} and \gls{icm}.
+
+\clearpage
+\section*{Abbreviations, Acronyms and Initialisms}
+
+% No need for \glsaddall in no-index mode if they are used above,
+% but you *can* force-add if you want:
+% \glsaddall[types={galtype,asttype}]
+
+\printnoidxglossary[type=galtype,title={Galaxy Types / Stellar Associations}]
+\printnoidxglossary[type=asttype,title={Astrophysical Concepts \& Techniques}]
+
+\end{document}

@@ -1,0 +1,1029 @@
+\chapteropen
+\chapter{Paper 3: Blue Globular Clusters as Tracers of Environmental Processing }\label{ch:paper3}
+
+\hypertarget{ch:paper3}{}
+\glsresetall
+\quoteFour
+
+\chapterpublicationnote
+    {Pomeroy_2026b}
+    {This chapter is adapted from the submitted article.}
+    {This article was submitted under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence:
+    \url{https://creativecommons.org/licenses/by/4.0/}.}
+    {The candidate led the analysis, interpretation, figure preparation, and manuscript drafting; co-authors contributed to scientific discussion, supervision, and revision.}
+    
+\section{Chapter Introduction}
+
+The preceding chapters established two complementary signatures of environmental processing in the Coma Cluster core. In our first paper, we found evidence that the dense cluster environment influences the properties and spatial distribution of \glspl{css}, including a dependence of the cluster-wide \gls{ucd} distribution on luminosity and color. We also identified a bright-end excess in the \gls{gclf}, consistent with the possibility that stripping-related processes contribute to the formation of a subpopulation of \glspl{ucd}. In our second paper, we moved from the cluster-wide population to individual galaxies, identifying several systems with deficient \gls{gc} populations relative to expectations from the \gls{gc} specific frequency. The azimuthal structure of these deficient \glspl{gcs} was not uniform: some systems showed strong anisotropy, while others were nearly isotropic. This diversity suggested that environmental processing does not act as a single, uniform mechanism, but is instead modulated by local conditions, orbital history, and intrinsic galaxy properties.
+
+In this chapter, we extend that picture by asking whether the color composition of \gls{gc} populations carries an additional environmental signature. This is motivated by the well-established distinction between red, metal-rich and blue, metal-poor \gls{gc} subpopulations. Because blue \glspl{gc} are generally more spatially extended and less tightly bound to their host galaxies, they are expected to be especially sensitive to tidal stripping, repeated high-speed encounters, and the dense intracluster environment. We therefore use \gls{gc} population colors as tracers of environmental processing, testing how they vary with measures of environment on multiple scales, including the global cluster potential, the influence of the central \glspl{bcg}, and the local \gls{gc} density field.
+
+\clearpage
+\section{Manuscipt: A Kind of Blue: Signatures of Environmental Processing in Globular Cluster System Blue-fractions in the Coma Cluster}\label{sec:paper3}
+
+\begin{center}
+    \textbf{Abstract}
+\end{center}
+% \section*{}
+Globular clusters (GCs) are stable, long-lived systems that trace the dynamical histories of galaxies in dense environments. Using Hubble Space Telescope Advanced Camera for Surveys imaging, we construct a catalog of 23,351 GC candidates in the Coma Cluster and combine it with SDSS- and SIMBAD-derived host-galaxy data to define a sample of 173 bright galaxies. Comparing median globular cluster system (GCS) color with host-galaxy color, we find substantial residual scatter around the canonical mass--metallicity trend, motivating a search for environmental drivers of the GC color distribution. We therefore define the blue-GC fraction excess, \Dfb, which measures the background-corrected blue-GC abundance relative to the luminosity-based Coma reference, and examine its dependence on environmental metrics spanning cluster-centric radius, BCG proximity, a BCG tidal proxy, local GC density, and GCS asymmetry. The strongest environmental dependence is associated with local GC density: galaxies in the highest quartile of local GC density are more than three times as likely to show blue-GC fraction deficits as those in the lowest quartile ($75\%$ versus $21\%$). The relative contribution of the blue, metal-poor GC component is therefore reduced in the densest local GC environments. These results identify the blue-GC fraction as the most sensitive tracer of environmental structure in the Coma core.
+However, the systems highlighted by the different diagnostics are not identical, so the inferred environmental signal is best interpreted as tracing related but distinct aspects of the dense-core environment. 
+Overall, the modulation of the GC color distribution is more consistent with structured local environmental processing than with a simple smooth, radially isotropic cluster effect. 
+
+\par
+\subsection{Introduction}\label{sec:intro}
+\subsubsection{Extragalactic Globular Clusters}
+
+Globular clusters (GCs) are compact stellar systems found in the halos of galaxies \citep[\eg][]{Brodie_2006, Beasley_2020}. They form early in the evolution of their host galaxies and can survive for a Hubble time \citep[\eg][]{Strader_2005,Brodie_2006,Kruijssen_2015, Forbes_2018a}. As a result of their longevity and close connection to their host galaxies, GC populations provide valuable fossil records of galaxy formation and assembly \citep[\eg][]{Brodie_2006, Renaud_2018}.
+
+Globular cluster systems (GCSs) in massive galaxies are observed to exhibit a pronounced bimodality in their color and metallicity distributions, commonly interpreted as the presence of metal-poor (``blue'') and metal-rich (``red'') subpopulations \citep[\eg][]{Brodie_2006,Peng_2006}. This bimodality is well established across a wide range of galaxy masses and environments, and is generally understood to reflect differences in the formation epochs and assembly pathways of the two populations \citep[\eg][]{Brodie_2006, Forbes_2011,Forbes_2018a}. The metal-poor component (blue) is thought to form predominantly at early times, either in low-mass progenitor halos or during the initial phases of hierarchical assembly \citep[\eg][]{Brodie_2006, Reina-Campos_2019, Pfeffer_2023}, while the metal-rich population (red) is more closely associated with the main body of the host galaxy and likely forms during later, more chemically enriched star-formation events, such as dissipative collapse or major mergers \citep[\eg][]{Ashman_1992, Reina-Campos_2019, Pfeffer_2023}. Spatially, these subpopulations display markedly different distributions: red GCs are typically more centrally concentrated and closely follow the stellar light of their host galaxy, whereas blue GCs form a more spatially extended halo component that often traces the galaxy’s dark matter potential \citep[\eg][]{Harris_2010a, Durrell_2014, Reina-Campos_2022, Reina-Campos_2026}. This structural dichotomy renders the blue population particularly susceptible to tidal stripping and environmental processing in dense environments \citep[\eg][]{Bekki_2003, Ramos_2015}.
+
+\subsubsection{Galaxy clusters}
+
+Galaxy clusters are dynamically active environments in which interactions between galaxies, strong tidal fields, and mergers can substantially alter galaxy morphology and structure \citep[\eg][]{Moore_1996, Boselli_2006}. In dense systems such as the Virgo, Fornax, Antlia, and Coma clusters, these processes also modify the associated GCSs of cluster galaxies \citep[][]{Bekki_2003,Peng_2011}. During such interactions, GCs may become unbound from their progenitor galaxies while remaining bound to the cluster potential, forming a population of intracluster globular clusters (ICGCs) \citep[\eg][]{White_1987, West_1995, Kissler-Patig_1999, Bassino_2003, Lee_2010b, Peng_2011}.
+
+Although individual stars are undetectable at the distance of the Coma Cluster ($\sim\!100$~Mpc), the brightest GCs are readily detectable as point sources \citep[\eg][]{Harris_1987, Hammer_2010, Peng_2011}. Combined with their early formation, long lifetimes, and sensitivity to environmental processes, this makes GCs and their spatial distributions powerful tracers of galaxy evolution in dense cluster environments \citep[\eg][]{Brodie_2006, Durrell_2014, Madrid_2018, Renaud_2018}.
+
+% \defcitealias{Pomeroy_2026a}{RTP26}
+ICGC populations have been identified in several galaxy clusters, including Coma \citep{Harris_1987,Peng_2011}, Virgo \citep{Lee_2010b,Durrell_2014}, and Fornax \citep{Bassino_2003,Saifollahi_2025}. \citet{Peng_2011} detected a substantial population of ICGCs in the Coma core, dominated by blue (metal-poor) objects, while \citet{Madrid_2018} extended this work by mapping the wide-field spatial distribution of GC candidates across the cluster core. In our previous study \citep{Pomeroy_2026a}, hereafter \citetaliaslinked{Pomeroy_2026a}, we identified deficits in the GC populations of several Coma galaxies, along with asymmetric azimuthal distributions in their GCSs, suggestive of ongoing or past tidal stripping.
+
+Related studies in other nearby clusters have demonstrated the diagnostic power of GC color subpopulations for tracing environmental effects. In the Virgo cluster, \citet{Coenda_2009} separated GC populations into blue and red components and found that the blue subpopulation is preferentially affected by cluster-centric processes.  Similarly, \citet{Liu_2011} identified radial color gradients in Fornax cluster galaxies, consistent with the preferential removal of outer, metal-poor GCs. More recently, \citet{Saifollahi_2025} used early \emph{Euclid} observations to identify ICGC candidates in Fornax through color selection and comparison with the intracluster light. \citet{DAbrusco_2026} further demonstrated that the ICGC population in Fornax exhibits an elongated spatial morphology dominated by blue objects, consistent with an origin in stripped galaxy halos rather than in situ formation. Dark matter simulations of a galaxy-cluster halo by \citet{Ramos-Almendares_2018} have also shown that ICGCs are dominated by blue GCs because they are more prone to be tidally stripped. Most recently, \citet{Reina-Campos_2026} found that blue GCs perform better than the red GCs as mass tracers, because they are more spatially extended and thus more prominent in the intracluster medium, so they are sampling the cluster-scale potential rather than just individual galaxy halos.
+
+\subsubsection{Motivation and Overview}
+
+In this paper, we extend these analyses by combining spatial diagnostics with photometric information to investigate the color-dependent structure of GCSs in Coma. Building on our previous identification of GC deficits and azimuthal asymmetries \citepaliaslinked{Pomeroy_2026a}, we introduce additional diagnostics in magnitude and color space to test whether galaxies showing evidence of environmental stripping also exhibit systematic changes to the spatial distribution of their blue GC subpopulations and to the blue fraction (\psub{f}{b}) relative to cluster-mean expectations. Such behavior would be consistent with preferential depletion of the more extended, metal-poor GC component \citep[\eg][]{Brodie_2006, Beasley_2020}. This framework provides a direct link between GC subpopulation structure and environmental processing in dense cluster environments.
+
+% \begin{deluxetable*}{ccccccccccc}
+% \tabletypesize{\footnotesize}
+% \tablecaption{Example Rows from the Compact Stellar System Catalog\label{tab:css_catalog_example}}
+% \tablehead{
+% \colhead{R.A.} &
+% \colhead{Decl.} &
+% \colhead{${\rm F814W}_{\rm flux}$} &
+% \colhead{${\rm F475W}_{\rm flux}$} &
+% \colhead{${\rm F814W}$} &
+% \colhead{${\rm F475W}$} &
+% \colhead{${\rm F475W}-{\rm F814W}$} &
+% \colhead{Pointing} &
+% \colhead{$x$} &
+% \colhead{$y$} &
+% \colhead{Type} \\
+% \colhead{deg} &
+% \colhead{deg} &
+% \colhead{e$^{-}$ s$^{-1}$} &
+% \colhead{e$^{-}$ s$^{-1}$} &
+% \colhead{mag} &
+% \colhead{mag} &
+% \colhead{mag} &
+% \colhead{} &
+% \colhead{pix} &
+% \colhead{pix} &
+% \colhead{}
+% }
+% \startdata
+% 195.22724 & 28.00876 & 9.195 & 2.925 & 22.89666 & 24.78934 & 1.89268 & 2-0 & 3908.807 & 2553.225 & ucd \\
+% 195.01550 & 27.96468 & 9.185 & 7.585 & 22.89788 & 23.75466 & 0.85678 & 3-3 & 3370.593 & 2818.603 & gc  \\
+% 195.23414 & 28.00293 & 9.172 & 3.318 & 22.89942 & 24.65234 & 1.75292 & 2-0 & 4083.594 & 1972.316 & ucd \\
+% 194.87375 & 27.94261 & 9.171 & 4.936 & 22.89951 & 24.22118 & 1.32167 & 4-5 & 1241.823 & 3742.034 & ucd \\
+% 195.23817 & 28.03433 & 9.140 & 3.649 & 22.90327 & 24.54906 & 1.64579 & 2-0 & 1952.840 & 2770.281 & gc  \\
+% 195.02484 & 28.00455 & 9.138 & 4.207 & 22.90348 & 24.39460 & 1.49112 & 2-3 & 4144.263 & 3399.543 & gc  \\
+% \enddata
+% \tablecomments{
+% Only a portion of the catalog is shown here to illustrate its form and content.
+% The full table is available in machine-readable form.
+% Coordinates are given in decimal degrees for the J2000 epoch.
+% Fluxes are ACS fluxes in $e^-$.s$^{-1}$, magnitudes are apparent ACS magnitudes, and color is defined as $F475W-F814W$.
+% Object classifications are globular cluster candidates (\texttt{gc}), ultracompact dwarfs (\texttt{ucd}), or broader candidate objects (\texttt{cand}).
+% }
+% \end{deluxetable*}
+
+\begin{table*}[t]
+\centering
+\caption{Coma Compact Stellar System Catalog}
+\label{tab:css_catalog_example}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{ccccccccccc}
+\doubletoprule
+R.A. & Decl. & ${\rm F814W}_{\rm flux}$ & ${\rm F475W}_{\rm flux}$ & ${\rm F814W}$ & ${\rm F475W}$ & ${\rm F475W}-{\rm F814W}$ & Pointing & $x$ & $y$ & Type \\
+deg & deg & e$^{-}$ s$^{-1}$ & e$^{-}$ s$^{-1}$ & mag & mag & mag & & pix & pix & \\
+\midrule
+195.22724 & 28.00876 & 9.195 & 2.925 & 22.89666 & 24.78934 & 1.89268 & 2-0 & 3908.807 & 2553.225 & ucd \\
+195.01550 & 27.96468 & 9.185 & 7.585 & 22.89788 & 23.75466 & 0.85678 & 3-3 & 3370.593 & 2818.603 & gc  \\
+195.23414 & 28.00293 & 9.172 & 3.318 & 22.89942 & 24.65234 & 1.75292 & 2-0 & 4083.594 & 1972.316 & ucd \\
+194.87375 & 27.94261 & 9.171 & 4.936 & 22.89951 & 24.22118 & 1.32167 & 4-5 & 1241.823 & 3742.034 & ucd \\
+195.23817 & 28.03433 & 9.140 & 3.649 & 22.90327 & 24.54906 & 1.64579 & 2-0 & 1952.840 & 2770.281 & gc  \\
+195.02484 & 28.00455 & 9.138 & 4.207 & 22.90348 & 24.39460 & 1.49112 & 2-3 & 4144.263 & 3399.543 & gc  \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+Only a portion of the catalog is shown here to illustrate its form and content.
+The full table is available in machine-readable form.
+Coordinates are given in decimal degrees for the J2000 epoch.
+Fluxes are ACS fluxes in $e^{-}\,\mathrm{s}^{-1}$, magnitudes are apparent ACS magnitudes, and color is defined as ${\rm F475W}-{\rm F814W}$.
+Object classifications are globular cluster candidates (\texttt{gc}), ultracompact dwarfs (\texttt{ucd}), or broader candidate objects (\texttt{cand}).
+}
+\end{table*}
+
+The focus of this work, therefore, is to explore the nature of the GCSs around galaxies with atypical GCS in the Coma Cluster \citep[Abell 1656,][]{Abell_1989} using the dataset and methods outlined in Section~\ref{sec:p3_methods}. The focus of this work is therefore to examine the GCSs of galaxies in the Coma Cluster \citep[Abell 1656,][]{Abell_1989} whose GC populations depart from simple host-galaxy scaling expectations, using the dataset and methods outlined in Section~\ref{sec:p3_methods}. The analysis begins in Section~\ref{sec:GC_metallicity_to_host_metallicity} with a comparison between mean GCS color and host-galaxy stellar color. In Section~\ref{sec:GC_col_vs_environment}, we examine how the GC color distribution, quantified through excess blue-subpopulation membership, varies with cluster-wide, intermediate-scale, and local environmental factors. In Section~\ref{sec:color_asymmetry}, we explore the relationship between this GC color diagnostic and GCS asymmetries. We discuss the results of these analyses in Section~\ref{sec:p3_results_discuss} before concluding in Section~\ref{sec:p3_conclusion}.
+
+A distance to Coma of \qty{100}{\mega\parsec} ($(m-M)\qty{=35.0}{\mag}$) is adopted \citep{Carter_2008}.
+
+\subsection{Data and Methods}\label{sec:p3_methods}
+
+The original GC dataset was presented in \citet{Madrid_2018} with refinements detailed in \citet{Pomeroy_2025}, hereafter \citetaliaslinked{Pomeroy_2025}. The final dataset of \RTPVarDetTotal detections used here, consists of \RTPVarCSSTotal CSS with \RTPVarGCTotal GC candidates and \RTPVarUCDTotal UCD candidates.  
+
+The ACS data used for this work were obtained under HST programs: GO 10861 \citep{Carter_2008}, GO 11711 \citep{Cho_2016} and GO 12918 \citep{Harris_2017b} with the reduction process given in \citet{Madrid_2018}. The ACS pointings cover the core ($\sim1$Mpc) of Coma, including NGC 4889 and NGC 4874, the two central dominant galaxies that define Coma’s unusual dual-BCG system. The ACS data also include IC~4051 a giant elliptical galaxy that has a large population of GCs \citep{Woodworth_2000, Madrid_2018}, and UCDs \citepaliaslinked{Pomeroy_2025}. The ACS data were obtained using two filters: F475W and F814W. The format of this data is shown in Table~\ref{tab:css_catalog_example}.
+
+\subsubsection{Galaxy Sample, Cross-matching, and Derived Quantities}
+% \label{ssec:gal_sample}
+
+We use the same list of galaxies in the core of Coma presented in \citetaliaslinked{Pomeroy_2026a}. In summary, 173 galaxies in the Coma region were extracted by querying SIMBAD TAP within a fixed sky window (RA $\ang{\sim194.769;;}$ to $\ang{\sim195.289;;}$, Dec $\ang{\sim27.826;;}$ to $\ang{\sim28.122;;}$) with further filters on redshift, object type and luminosity also included. Galaxy morphological properties (ellipticity, PA) were also obtained from SIMBAD. Homogeneous SDSS DR17 photometry \citep{Abdurrouf_2022} was used to extract cross-matched extinction-corrected $g$, $r$, and $i$ cModel magnitudes. Galaxy effective radii were likewise obtained preferentially from SDSS $r$-band model fits derived from de Vaucouleurs or exp $r$-band photometry.
+
+For this study, the galaxy dataset was augmented by calculating color indices from the sourced SDSS color information. For 94\% of galaxies we use SDSS $g-i$; for completeness, the remainder use Johnson $B-V$ (5\%). Results are unchanged if restricted to $g-i$-only galaxies. Two galaxies ($\sim\!1\%$) lacked usable optical color information and were excluded from analyses involving host-galaxy color. 
+
+We emphasize non-parametric statistics throughout this work, using Spearman rank coefficients for monotonic trend tests and Mann–Whitney tests for subgroup comparisons, because the relevant distributions are not assumed to be Gaussian and several of the relations are not expected to be strictly linear. More details are given in Appendix~\ref{app:Spearman_Mann_Whitney_Huber}.
+
+\subsection{Median GC to Host Galaxy Color}\label{sec:GC_metallicity_to_host_metallicity}
+
+As a first diagnostic, we examine the relationship between the metallicity of the GC population and the mean stellar metallicity of the host galaxy, using integrated optical colors as proxies for metallicity. Correlations between GC system colors and host-galaxy luminosity/color are well established in nearby cluster surveys \citep[\eg Virgo;][]{Peng_2006, Peng_2008} and in lower-density comparisons \citep[\eg][]{Cho_2012}. Therefore, the primary aim of this analysis is to establish a benchmark for GCS colors as a function of host galaxy properties, and to identify systems whose GC populations deviate significantly from this baseline.
+
+We anchor this comparison using the well-established galaxy color--magnitude relation, employing host-galaxy optical luminosity ($V$ magnitude) and color ($g-i$) as proxies for stellar mass and metallicity, respectively \citep[\eg][]{Visvanathan_1977, Bower_1992,Gallazzi_2005,Gallazzi_2006}. These quantities are compared to the median color of the GC population measured within $8\Reff$ for each galaxy.
+
+After excluding galaxies with fewer than $\psub{N}{GC}=8$ GCs within $8\Reff$, the final median-color sample comprises 105 galaxies with mean host-galaxy color $\langle\psub{C}{gal}\rangle = 1.10 \pm 0.11$ and mean median GC color $\langle\psub{C}{GC}\rangle = 1.51 \pm 0.09$. The bulk of the sample (96 galaxies) lies within $0.75<\psub{C}{gal}<1.5$, which we use for visualization in \cref{fig:median_gc_color_to_gal}. Correlation coefficients are computed using the full color sample, and restricting the comparison to the bulk color range changes the fitted correlation strengths slightly without altering the qualitative trends. Restricting the comparison to the bulk color range changes the fitted correlation strengths slightly, but does not alter the qualitative trends.
+
+We find a weak but statistically significant relationship between host-galaxy optical color and the median color of the GC population within $8\Reff$, with a Spearman correlation coefficient of $\rho \simeq 0.37$, shown in \cref{fig:median_gc_color_to_gal:A}.
+
+\begin{figure}[ht!]
+\centering
+    \begin{subfigure}[t]{0.33\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GC_host_relations_panel_A.png}
+        \caption{GCS color (\ie Median GC color (F475W-F814W) within $R<8\Reff$) as a function of host-galaxy optical color ($g-i$).}
+        \label{fig:median_gc_color_to_gal:A}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.31\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GC_host_relations_panel_B.png}
+        \caption{GCS color as a function of host-galaxy $V$-band magnitude, showing the primary dependence on galaxy luminosity.}
+        \label{fig:median_gc_color_to_gal:B}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.32\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GC_host_relations_panel_C.png}
+        \caption{Host-galaxy optical color ($g-i$) as a function of $V$-band magnitude, showing the underlying color–magnitude relation of the galaxy population.}
+        \label{fig:median_gc_color_to_gal:C}
+    \end{subfigure}
+    \vspace{0.6em}
+    \begin{subfigure}[t]{0.78\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GC_host_relations_panel_D.png}
+        \caption{Residual GCS color, after subtracting the best-fitting linear relation from panel (b), plotted as a function of host galaxy optical color. Galaxy labels prefixed `L' indicate LEDA IDs.}
+        \label{fig:median_gc_color_to_gal:D}
+    \end{subfigure}
+\caption[Relationships between the GCS color and host-galaxy properties for Coma Cluster members.]{Relationships between the GCS color and host-galaxy properties for Coma Cluster members. GCS color is Median GC color (F475W-F814W) within $R<8\Reff$. The residuals in panel (d) isolate deviations from the luminosity-driven relation, demonstrating that the scatter in median GC color is not driven solely by host-galaxy luminosity. Colors indicate host-galaxy $V$ magnitude, and marker size scales with the number of GCs within $8\Reff$. The shaded band shows median-absolute-deviation based estimate (\psub{\sigma}{MAD}) of the residual scatter; the typical bootstrap uncertainty on the median GC color is $\qty{\pm0.043}{\mag}$. For visual clarity, the host galaxy color range in all panels show the bulk color locus $0.75<\psub{C}{gal}<1.5$, however, all quoted correlations are calculated from the full sample with valid colors.}
+\label{fig:median_gc_color_to_gal}
+\end{figure}
+% \clearpage
+
+The median GC color likewise shows a moderate correlation with host-galaxy luminosity ($\rho \simeq -0.40$; see \cref{fig:median_gc_color_to_gal:B}), indicating that the GC metallicity distribution remains linked to the host-galaxy mass scale. However, this correlation is weaker than that observed for the galaxy stellar population itself, implying that galaxy luminosity alone does not fully account for the observed variance in GC-system metallicities. For completeness, we examined the dependence of host-galaxy color and median GC color on galaxy luminosity. As expected, host-galaxy optical color correlates strongly with $V$-band magnitude ($\rho \simeq -0.49$), reflecting the canonical galaxy color--magnitude relation, as shown in \cref{fig:median_gc_color_to_gal:C}.
+
+To isolate deviations from the luminosity-driven relation, we subtract the best-fitting linear dependence on host-galaxy $V$-band magnitude, as shown in \cref{fig:median_gc_color_to_gal:B}. The final panel, \cref{fig:median_gc_color_to_gal:D}, therefore shows the residual median GC color after subtracting this luminosity trend, plotted as a function of host-galaxy color. After removal of the luminosity dependence, a weak positive residual correlation between GCS color and host-galaxy color remains ($\rho \simeq 0.20$). The median absolute deviation (MAD) scaled scatter of the luminosity-subtracted residuals is $\sigma_{\rm MAD}=0.08$ mag, indicated by the shaded region in \cref{fig:median_gc_color_to_gal:D}, compared with a typical bootstrap uncertainty on the median GC color of $\sim 0.043$ mag. Thus, the residual scatter is larger than expected from measurement uncertainty alone, suggesting that galaxies of similar luminosity can host GC systems with measurably different color distributions. The remaining host-color trend is weak, however, so we treat it as suggestive rather than as a primary driver of the GC color variance.
+
+We repeated the median-color analysis for the high-coverage subset used in the environmental analysis below. This subset excludes galaxies for which the inner apertures are substantially clipped by the ACS footprint. The resulting correlation coefficients are very similar to those obtained for the full sample, indicating that the median GC color--host-galaxy color trends are not materially affected by footprint coverage. Full details of this validation are given in Appendix~\ref{app:median_gc_gal_color_support_validation}.
+
+Overall, redder galaxies tend to host redder GC systems, but the substantial scatter about this relation shows that host-galaxy color alone does not fully describe the GC color distribution. After subtracting the primary luminosity dependence, only a weak residual correlation with host-galaxy color remains, suggesting that galaxy luminosity is the dominant driver of the trend, but not the only relevant factor. This residual scatter motivates the subsequent analysis, in which we move beyond median GCS color to examine whether environmental information provides additional explanatory power, as also suggested by recent studies of GC system scaling relations \citep[e.g.][]{Hartman_2023}.
+
+\subsection{GC Color Variance versus Environment}\label{sec:GC_col_vs_environment}
+
+While the median GC color within $\sim8\Reff$ provides a useful first diagnostic, it cannot distinguish between changes in the relative contributions of the blue and red GC subpopulations. We therefore adopt a GMM description of the GC color distribution to characterize the blue--red subpopulation balance as a function of environment. Using a fixed Coma-calibrated mixture model provides a stable reference frame for comparing galaxies across a wide range of local environments, while minimizing the degeneracies that arise when fitting low-number subsamples independently.
+
+
+Our primary diagnostic throughout this work is the blue-GC fraction excess, \Dfb, \ie 
+\begin{equation}
+    \Dfb \equiv \meanPblue_{\rm bgsub} - \meanPblue_{\rm Coma}(\MV),
+\end{equation}
+where $\meanPblue_{\rm bgsub}$ is the background-corrected mean blue-GC subpopulation probability for a galaxy's GC system, and $\meanPblue_{\rm Coma}(\MV)$ is the empirical luminosity-dependent Coma reference relation. Physically, positive values of \Dfb\ indicate GC systems with an enhanced blue/metal-poor contribution relative to the luminosity-based Coma reference, while negative values indicate GC populations with red relative excesses.
+
+We examine these blue fraction excesses as a function of four environmental axes: (i) cluster-centric radius, as a probe of the global cluster potential; (ii) proximity to the BCGs; (iii) a luminosity-weighted BCG tidal proxy, as an intermediate-scale environmental measure; and (iv) local GC density, quantified using a Voronoi-based estimator. In all cases, we assess the robustness of observed trends to aperture choice, magnitude limits, and finite-number uncertainties.
+
+\begin{figure}[ht]
+    \begin{subfigure}[t]{0.47\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GMM_LEDA_44792.png}
+        \caption{Example galaxy GCS with blue excess - LEDA~44792}
+        \label{fig:example_GMM_comparison:a}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.47\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GMM_NGC_4872.png}
+        \caption{Example galaxy GCS with red excess - NGC~4872}
+        \label{fig:example_GMM_comparison:b}
+    \end{subfigure}
+    \vspace{0.6em}
+    \begin{subfigure}[t]{0.47\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GMM_IC_3968.png}
+        \caption{Example galaxy \#1 - GCS with red excess in multiple diagnostics - IC~3968}
+        \label{fig:example_GMM_comparison:c}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.47\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Coma_GMM_NGC_4871.png}
+        \caption{Example galaxy \#2 - GCS with red excess in multiple diagnostics - NGC~4871}
+        \label{fig:example_GMM_comparison:d}
+    \end{subfigure}
+    \caption[Representative fixed-GMM projections for individual Coma galaxy GC systems.]{Representative fixed-GMM projections for individual Coma galaxy GC systems. Histograms show the fraction of GCs in each color bin. The blue and red curves show the Coma cluster calibrated fixed-GMM blue and red subpopulation projections, summed over the populated magnitude bins; the black curve shows their total. The fixed-GMM curves are scaled to the same color-bin width, so their values are directly comparable to the histogram heights. The vertical dotted line marks the median GC color of the GCS. Annotated values of \(\Dfb\) give the blue-GC fraction excess used in the environmental analysis. Positive values correspond to bluer GC populations, while negative values correspond to populations with redder populations relative to the cluster mean. IC~3968 and NGC~4871 are included as examples that recur across the environmental and asymmetry diagnostics discussed in Sections~\ref{sec:GC_col_vs_environment}--\ref{sec:color_asymmetry}.}
+\label{fig:fixed_GMM_projection_examples}
+\end{figure}
+
+\subsubsection{Mixture-based Diagnostics}
+
+For each galaxy, we select GCs within a projected elliptical radius of $8\Reff$ to define a representative sample of its GCS. Using the cluster-wide GMM parameters derived from the Coma color--magnitude distribution \citepaliaslinked{Pomeroy_2025}, we compute the mean blue-subpopulation membership probability, $\meanPblue$, for each galaxy. This probability-based quantity ensures that all GCs contribute to the measurement, while objects lying near the overlap of the blue and red components are weighted fractionally rather than assigned to a single population. The adopted F814W magnitude bins and corresponding GMM parameter values are listed in Appendix~\ref{app:gmm_methodology}.
+
+A local background correction is then applied using an annulus spanning $12-20\Reff$. The subtraction is scaled using effective, rather than purely geometric, aperture and annulus areas, incorporating both fractional HST footprint coverage and pointing-dependent depth through the per-pointing completeness factor $\psub{f}{eff}$. This treatment follows the same footprint- and depth-aware method adopted in \citetaliaslinked{Pomeroy_2026a}, although here it is applied to the mixture-based $\meanPblue$ diagnostic rather than to the specific-frequency and spatial-density analyses used in that work. 
+
+To isolate environmental effects at fixed host luminosity, we first model the empirical relation between the background-corrected mean blue-component probability, \meanPblue, and host-galaxy absolute magnitude, \MV, using a robust Huber regression (see Appendix~\ref{app:Spearman_Mann_Whitney_Huber}). We then define \Dfb\ as the excess from this relation, such that \Dfb\ measures whether a galaxy has a higher or lower blue-GC fraction than typical for Coma galaxies of similar luminosity.
+
+Representative examples of this fixed-GMM projection are shown in \cref{fig:fixed_GMM_projection_examples}. These examples illustrate positive and negative \Dfb\ values correspond to visible shifts in the relative blue/red GC color distribution, while also emphasizing the formal \Dfb\ value includes the local-background correction applied consistently in the environmental analysis of the next section.
+
+\subsubsection{Spatial Context for the Galaxy-level \texorpdfstring{$\bm{\Dfb}$}{Delta fb} Signal}
+\label{sec:dfb_spatial_context}
+
+\begin{figure*}[ht!]
+    \centering
+    \includegraphics[width=1\linewidth]{figures/paper 3/Coma_blue-GC_fraction_excess.png}
+    \caption[Spatial context for the galaxy-level blue-GC fraction excess, \texorpdfstring{$\Dfb$}{Delta fb}, across the Coma core.]{Spatial context for the galaxy-level blue-GC fraction excess, \Dfb, across the Coma core. The background image is from SDSS, with galaxy markers colored by \Dfb\ and scaled by the number of CSS candidates within the inner aperture. Positive \Dfb\ values indicate an excess blue-GC contribution relative to the luminosity-based Coma reference, while negative values indicate a blue-GC fraction deficit. Labeled galaxies are shown for orientation and cross-reference with later discussion. The map is intended as a qualitative overview of the projected spatial distribution of the \Dfb\ measurements; quantitative environmental trends are examined in the following sections.}
+    \label{fig:dfb_spatial_map}
+\end{figure*}
+To place the galaxy-level blue-GC fraction excess in its broader cluster context, \cref{fig:dfb_spatial_map} shows \Dfb\ overlaid on an SDSS image of the Coma core. Each galaxy is colored by its blue-GC fraction excess, with positive values indicating a larger blue-GC contribution than expected from the Coma reference relation and negative values indicating a relative blue-GC deficit. Marker sizes scale with the number of CSS candidates within the inner aperture, emphasizing the systems with the strongest statistical support.
+
+This spatial view provides a qualitative bridge between the mixture-based diagnostic and the environmental analysis that follows. The labeled galaxies are included for orientation and cross-reference with later discussion, rather than as individual case studies at this stage. The purpose of the map is therefore to show where the galaxy-level \Dfb\ measurements lie within the projected Coma core and to provide visual context for the environmental comparisons below.
+
+We emphasize that \cref{fig:dfb_spatial_map} is intended as an overview rather than a substitute for the statistical analysis. Projected position and local-background structure all limit purely visual interpretation. Nevertheless, the map illustrates the spatial setting in which the mixture-based \Dfb\ diagnostic is measured, and motivates the quantitative tests against cluster environment in the following sections.
+
+\subsubsection{Cluster-centric Location Test}\label{ssec:cluster_centric_test}
+
+We test whether cluster-scale environmental processing affects the GC color distribution by searching for correlations between \Dfb\ and cluster-centric radius within the fixed-GMM framework. As summarized in Table~\ref{tab:Coma_centroid_locations}, the definition of the Coma Cluster center is not unique, reflecting offsets between the galaxy distribution, hot gas, and total mass. We therefore repeat the analysis using several physically motivated centers, including the X-ray peak, SZ peak, geometric center of the galaxy distribution, and the midpoint between the two BCGs.
+
+\renewcommand{\arraystretch}{1.2}
+\begin{table}[t]
+\centering
+\caption{Comparison of defined centers in the Coma Cluster.}
+\label{tab:Coma_centroid_locations}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccll}
+\doubletoprule
+Description & \multirow{2}{1.0cm}{\centering Test Section} & RA (J2000) & Dec (J2000) & Significance & Reference \\
+            &                                                       & (deg)      & (deg)       &              &           \\
+\midrule
+X-ray peak
+& \ref{ssec:cluster_centric_test}
+& 194.9271
+& 27.9706
+& \asymcomment{6.5cm}{X-ray peak measured by XMM-Newton and Chandra. Represents the densest part of the ICM.}
+& \citet{Churazov_2012} \\
+
+SZ Effect
+& \ref{ssec:cluster_centric_test}
+& 194.9471
+& 27.9311
+& \asymcomment{6.5cm}{Measurement of Sunyaev-Zeldovich (SZ) effect by the Planck satellite. Peak of gas/electron pressure.}
+& \asymcomment{3.5cm}{\citet{PlanckCollaboration_2016}} \\
+
+\asymcomment{1.5cm}{Geometric Center}
+& \ref{ssec:cluster_centric_test}
+& 194.9350
+& 27.9125
+& \asymcomment{6.5cm}{From the original Abell catalog, the `conventional' center based on the distribution of member galaxies.}
+& \citet{Abell_1989} \\
+
+NGC~4874
+& \ref{ssec:BCG_proximity_test}
+& 194.8988
+& 27.9592
+& \asymcomment{6.5cm}{BCG \#1 -- Often considered as the central galaxy due to its position at the bottom of a large potential well, with a number of massive satellite galaxies.}
+& \citet{GaiaCollaboration_2021} \\
+
+NGC~4889
+& \ref{ssec:BCG_proximity_test}
+& 195.0337
+& 27.9770
+& \asymcomment{6.5cm}{BCG \#2 -- The most massive galaxy in the cluster. Likely the center of a separate sub-clump merging with the main body.}
+& \citet{Skrutskie_2006} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}
+
+% \begin{deluxetable}{lcccc}
+% \tablecaption{Comparison of Spearman rank parameters for radial cluster-centric trends of \Dfb\ with varying center definition
+% \label{tab:cluster_center_robustness}}
+% \tablehead{
+%     \colhead{Center} & \colhead{$N$} & \colhead{$\rho$} & \colhead{$p$} & \colhead{Slope}
+% }
+% \startdata
+% BCG midpoint & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}\,(100\,\mathrm{kpc})^{-1}$ \\
+% X-ray peak & 93 & $+0.241$ & 0.020 & $0.044_{-0.021}^{+0.019}\,(100\,\mathrm{kpc})^{-1}$ \\
+% SZ peak & 93 & $+0.236$ & 0.023 & $0.046_{-0.024}^{+0.023}\,(100\,\mathrm{kpc})^{-1}$ \\
+% Geometric & 93 & $+0.206$ & 0.048 & $0.038_{-0.023}^{+0.022}\,(100\,\mathrm{kpc})^{-1}$ \\
+% NGC 4874 & 92 & $+0.184$ & 0.079 & $0.031_{-0.018}^{+0.017}\,(100\,\mathrm{kpc})^{-1}$ \\
+% NGC 4889 & 92 & $+0.187$ & 0.074 & $0.034_{-0.021}^{+0.019}\,(100\,\mathrm{kpc})^{-1}$ \\
+% Nearest BCG & 93 & $+0.247$ & 0.017 & $0.064_{-0.031}^{+0.032}\,(100\,\mathrm{kpc})^{-1}$ \\
+% \enddata
+% \tablecomments{Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling. The nearest-BCG test, while not strictly a center-based test, is included here for comparative purposes.}
+% \end{deluxetable}
+% \vspace{-1.5em}
+
+As a fiducial cluster-centric reference point, we adopt the projected midpoint between the two dominant BCGs, NGC~4874 and NGC~4889. This choice provides a symmetric reference for the dual-BCG core and has been used previously as a Coma cluster-center definition in studies of the central galaxy population \citep[\eg][]{Weinmann_2011, Lansbury_2014, Mendelin_2017}. It is also physically motivated by the well-established substructure of the Coma core, where the two dominant galaxies are associated with distinct projected subclusters \citep[\eg][]{Colless_1996}. 
+
+When adopting the BCG midpoint as the fiducial cluster center, we find a significant positive correlation between cluster-centric radius and the blue-GC fraction excess, \Dfb\ ($\rho=0.27$, $p=8.9\times10^{-3}$), with a bootstrap slope of $0.06_{-0.026}^{+0.025}(100\mathrm{kpc})^{-1}$. Similar positive trends are recovered when the analysis is repeated using distance from the X-ray peak, SZ peak, geometric center, and distance to the nearest BCG, as summarized in Table~\ref{tab:cluster_center_robustness}. This indicates that the result is not strongly dependent on the exact definition of cluster center. Across the radial range probed, the positive gradient in \Dfb\ suggests that the GC color distribution varies systematically with location in the cluster environment. Physically, this indicates the blue-GC fraction increases with distance from the cluster center. 
+
+The weakness of the cluster-centric trends is itself informative. Although positive correlations between \Dfb\ and projected cluster-centric radius are recovered for several choices of center, the correlations remain modest and are weaker than the dependence on local GC density. Moreover, changing the adopted center from the BCG midpoint to the X-ray peak, SZ peak, or geometric center does not reveal a single preferred radial coordinate that organizes the GC color-mixture signal. In this sense, the weak center-dependent trends provide evidence that the GC population in the Coma core has not been fully mixed into a simple virialized configuration with respect to the present-day cluster potential.
+
+% During tests designed to validate the robustness of our result, we also find that the raw (non-background corrected) blue-GC fraction excess, $\Delta f_\mathrm{b,raw}$, shows no significant correlation with cluster-centric radius when the same fiducial center is adopted ($\rho=0.07$, $p=0.53$). This suggests the environmental signal is not apparent in the inner-aperture population alone, but emerges only after subtraction of the local surrounding GC population. \rednote{Is this necessary? }
+
+
+\begin{table}[t]
+\centering
+\caption[Comparison of Spearman rank parameters for radial cluster-centric trends.]{Comparison of Spearman rank parameters for radial cluster-centric trends. Correlation of \Dfb\ with varying center definition}
+\label{tab:cluster_center_robustness}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\doubletoprule
+Center & $N$ & $\rho$ & $p$ & Slope \\
+       &     &        &     & $(100\,\mathrm{kpc})^{-1}$ \\
+\midrule
+BCG midpoint & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}$ \\
+X-ray peak & 93 & $+0.241$ & 0.020 & $0.044_{-0.021}^{+0.019}$ \\
+SZ peak & 93 & $+0.236$ & 0.023 & $0.046_{-0.024}^{+0.023}$ \\
+Geometric & 93 & $+0.206$ & 0.048 & $0.038_{-0.023}^{+0.022}$ \\
+NGC 4874 & 92 & $+0.184$ & 0.079 & $0.031_{-0.018}^{+0.017}$ \\
+NGC 4889 & 92 & $+0.187$ & 0.074 & $0.034_{-0.021}^{+0.019}$ \\
+Nearest BCG & 93 & $+0.247$ & 0.017 & $0.064_{-0.031}^{+0.032}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling.
+The nearest-BCG test, while not strictly a center-based test, is included here for comparative purposes.
+}
+\end{table}
+
+\subsubsection{Proximity to BCG(s)}\label{ssec:BCG_proximity_test}
+
+% While the global cluster-centric tests reveal an increasing blue-fraction trend with projected radial center distance in all cases, the BCG-split analysis yields no comparably strong result. When the sample is divided by nearest BCG, the NGC~4874 side shows only a marginal positive trend ($\rho=0.31$, $p=0.066$), while the NGC~4889 side shows no significant correlation.
+
+While we tested for trends between \Dfb\ and the distance of galaxies to whichever was the nearest BCG, we also test for correlations between \Dfb\ and proximity to the two central BCGs individually. For this, we distinguish with two BCG-centered distance tests. First, we compute the projected distance to each galaxy from NGC~4874 and NGC~4889, respectively, across the full sample, analogous to the other cluster-centric center definitions. These full-sample BCG-centered coordinates show weak positive trends with \Dfb\ (NGC~4874: $\rho=0.18$, $p=0.079$; NGC~4889: $\rho=0.19$, $p=0.074$), similar in strength to the X-ray, SZ, geometric-center, and BCG-midpoint tests, as detailed in Table~\ref{tab:cluster_center_robustness}. 
+
+Second, we examine galaxies within \qty{6}{\arcmin} ($\sim 175 \mathrm{kpc}$) of each BCG to test for local radial structure in the immediate BCG environment. For the BCG-centered local tests, we restrict the comparison to galaxies within $6\arcmin$ of each BCG, corresponding to $\simeq\qty{175}{\kilo\parsec}$ at the adopted Coma distance. This radius was chosen as a practical local-core scale: it remains within the useful HST/ACS footprint around the BCG regions while probing the immediate projected environment of each dominant galaxy. It is also smaller than the projected separation between NGC~4874 and NGC~4889 ($7.23\arcmin$, or $\simeq\qty{210}{\kilo\parsec}$), so the companion BCG is not included within the radial aperture of the other BCG-centered test. The choice is therefore not intended to define a physical boundary of the BCG halo, but to provide a consistent projected comparison scale for the two BCG-centered local environments. These restricted samples do not show significant monotonic trends, indicating that projected distance from either BCG alone is not the primary local coordinate governing the blue-GC fraction excess.
+
+% \begin{figure*}[t]
+%     \begin{subfigure}[t]{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=1\linewidth]{Coma_Fb_residual_NGC_4874_GMM_kpc.png}
+%         \caption{\Dfb\ as a function of projected distance from NGC~4874.}
+%         \label{fig:delta_pblue_ngc4874_split}
+%     \end{subfigure}
+%     \hfill
+%     \begin{subfigure}[t]{0.48\textwidth}
+%         \centering
+%         \includegraphics[width=1\linewidth]{Coma_Fb_residual_NGC_4889_GMM_kpc.png}
+%         \caption{\Dfb\ as a function of projected distance from NGC~4889.}
+%         \label{fig:delta_pblue_ngc4874_split}
+%     \end{subfigure}
+%     \caption[Blue-GC fraction offset, \Dfb, as a function of projected distance from the dual BCGs.]{Blue-GC fraction offset, \Dfb, as a function of projected distance from the dual BCGs. Black points show individual galaxies, while the blue and orange symbols mark the median values in the inner and outer radial bins, split at \ang{;3;} $(\qty{\approx 87}{\kilo\parsec})$. The annotated quantity $\Delta_{\mathrm{in-out}}$ gives the difference between the inner- and outer-bin medians, with the quoted interval derived from bootstrap resampling.}
+%     \label{fig:delta_pblue_bcg_split}
+% \end{figure*}
+
+% Nevertheless, the NGC~4874 side does show a suggestive inner--outer contrast. For this illustrative comparison, shown in \cref{fig:delta_pblue_ngc4874_split}, galaxies assigned to the NGC~4874 side of the cluster are divided at a projected separation of $3\arcmin$ from NGC~4874 ($\simeq\qty{87}{\kilo\parsec}$), defining inner and outer subsamples. NGC~4874 itself is shown for reference but excluded from the bin-median calculation. The inner subsample has a median \Dfb\ lower than the outer subsample, indicating GC populations with a redder offset closer to NGC~4874 (\cref{fig:delta_pblue_ngc4874_split}). NGC and IC galaxies are labelled on   This visualization is intended only as an illustrative complement to the correlation analysis; the sensitivity of the inferred offset to the exact inner--outer split radius is examined separately in Appendix~\ref{app:robustness_tests}.
+
+\subsubsection{Projected BCG Tidal Proxy} \label{ssec:intermediate_env}
+
+We next test whether the blue-GC fraction excess relative to the cluster mean, is related to the projected influence of the two central BCGs. Because the Coma core contains two dominant galaxies, NGC~4874 and NGC~4889, simple cluster-centric radius does not fully capture the intermediate-scale structure of the core. We therefore define a projected BCG tidal proxy intended to rank galaxies by their relative exposure to the BCG-dominated environment.
+
+% \begin{deluxetable}{lcccc}[b]
+% \tablecaption{Comparison of Spearman rank parameters for environmental trends of \Dfb.
+% \label{tab:envir_comparison}}
+% \tablehead{
+%     \colhead{Test} & \colhead{$N$} & \colhead{$\rho$} & \colhead{$p$} & \colhead{Slope}
+% }
+% \startdata
+% BCG midpoint & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}\,(100\,\mathrm{kpc})^{-1}$ \\
+% Local GC density & 93 & $-0.441$ & 9.58e-06 & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ \\
+% BCG tidal proxy & 91 & $-0.263$ & 0.012 & $-0.07_{-0.03}^{+0.03}$ \\
+% \enddata
+% \tablecomments{Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling. Slope for the BCG tidal proxy is quoted per unit of the adopted luminosity-weighted tidal proxy. This proxy is intended as a relative environmental indicator and is therefore reported in arbitrary units rather than as a calibrated physical tidal field.}
+% \end{deluxetable}
+
+The proxy is defined as
+\begin{equation}
+    T_{\rm BCG} \propto \sum_i \frac{L_i}{R_i^3},
+\end{equation}
+% \enlargethispage{\baselineskip}
+where the sum is taken over the two BCGs, $L_i$ is inferred from the BCG absolute magnitude, and $R_i$ is the projected separation between the galaxy and each BCG. The $L/R^3$ scaling is motivated by the leading-order dependence of a tidal field on the perturbing mass and separation, and similar luminosity-weighted environmental estimators have been used to rank local tidal influence in galaxy environments \citep[\eg][]{Muldrew_2012, Argudo-Fernandez_2015}. In the present analysis, however, this quantity is used only as a relative projected proxy. It is not a calibrated physical tidal field, since the line-of-sight separations and true dynamical masses are not known. We therefore report the proxy in arbitrary units and interpret only the rank ordering of galaxies.
+
+For this calculation, the two BCGs themselves are excluded, since the self-term in the $L/R^3$ estimator would be singular and would dominate the dynamic range without representing the tidal influence on a distinct galaxy. As summarized in Table~\ref{tab:envir_comparison}, \Dfb\ shows a significant but weaker anti-correlation with the projected BCG tidal proxy ($\rho=-0.26$, $p=\num{1.2e-2}$). Thus, galaxies with stronger projected BCG tidal proxy tend to have redder GC population excesses. Given the projection-dependent nature of the estimator, we interpret this result cautiously: it supports the broader evidence that BCG-scale environment is associated with changes in GC color distribution, but it should not be read as a direct measurement of the physical tidal field.
+
+\begin{table}[ht!]
+\centering
+\caption{Comparison of Spearman rank parameters for environmental trends of \Dfb.}
+\label{tab:envir_comparison}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\doubletoprule
+Test & $N$ & $\rho$ & $p$ & Slope \\
+\midrule
+BCG midpoint & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}\,(100\,\mathrm{kpc})^{-1}$ \\
+Local GC density & 93 & $-0.441$ & $9.58\times10^{-6}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ \\
+BCG tidal proxy & 91 & $-0.263$ & 0.012 & $-0.07_{-0.03}^{+0.03}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling.
+The slope for the BCG tidal proxy is quoted per unit of the adopted luminosity-weighted tidal proxy.
+This proxy is intended as a relative environmental indicator and is therefore reported in arbitrary units rather than as a calibrated physical tidal field.
+}
+\end{table}
+
+\subsubsection{Local GC Density}\label{ssec:local_env}
+We further tested for environmental effects using local background GC surface density. This quantity probes the local density environment traced by the surrounding GC surface density. This measure therefore probes local scales, rather than the intermediate environment of the tidal field or global environment of the cluster potential, tested previously.
+
+We estimate the local background GC density by constructing a Voronoi tessellation of the GC positions on the tangent plane (each cell area $A$ gives a per-GC surface density $\Sigma\sim 1/A$), and then taking the median of cells whose GCs lie in an annulus ($12-20\,\Reff$) around each galaxy to avoid circularity with the inner measurement. 
+
+As summarized in Table~\ref{tab:envir_comparison}, we find the strongest environmental dependence with local GC density. The GC color distribution becomes significantly redder compared to the cluster mean with increasing Voronoi-based local GC density ($\rho=-0.44$, $p=\num{9.6e-6}$). 
+
+These intermediate and local trends, compared in \cref{fig:env_trends_blue_f_resid}, are both consistent with the broader picture that galaxies in denser and more strongly perturbed core environments exhibit redder GC populations than the cluster mean. 
+
+As a simple summary of the local GC density trend, we compare galaxies in the lowest and highest quartiles of the local GC density distribution. In the lowest-density quartile, only $5/24$ galaxies ($21\%$; Wilson interval
+\footnote{Uncertainties on binomial fractions were estimated using the Wilson score interval, which provides better behaved confidence intervals than the simple Gaussian approximation, particularly for small samples or fractions close to zero or unity.}
+$14$--$30\%$) have $\Dfb<0$, whereas in the highest-density quartile $18/24$ galaxies ($75\%$; Wilson interval $65$--$83\%$) have $\Dfb<0$. Thus, blue-fraction deficits are more than three times more common in the densest projected GC environments. 
+
+In physical terms, the quartile split indicates a shift from relatively blue-rich GCSs in regions of low local GC density to relatively blue-poor GCSs in the highest-density parts of the cluster core. The median value of \Dfb\ changes sign, from \(+0.139\) in the lowest quartile of local GC density to \(-0.075\) in the highest quartile. This corresponds to a high--low median difference of \(-0.218^{+0.054}_{-0.064}\), indicating that galaxies in the densest local GC environments have substantially lower blue-GC fractions than those in the least dense regions.
+
+\begin{figure}[ht!]
+\centering
+\begin{minipage}{1\textwidth}
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/delta_pblue_bcg_mid.png}
+        \caption{\Dfb\ as a function of projected cluster-centric radius, adopting the midpoint between NGC~4874 and NGC~4889 as the fiducial cluster center. An increasing blue-GC fraction with distance is visible, with galaxies at larger cluster-centric radius tending to exhibit bluer GCs relative to the cluster mean.}
+        \label{fig:delta_pblue_bcg_mid:A}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/delta_pblue_local_density.png}
+        \caption{\Dfb\ as a function of local GC surface density, estimated from the Voronoi-based background map. This panel shows the strongest environmental dependence, showing galaxies in denser local GC environments tend to have red GC subpopulation excesses.}
+        \label{fig:delta_pblue_local_density:B}
+    \end{subfigure}
+    \vspace{0.6em}
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/delta_pblue_tidal_proxy.png}
+        \caption{\Dfb\ as a function of the BCG tidal proxy. This intermediate scale relation is weaker than that seen for local GC density, but remains consistent with a red GC subpopulation excess in stronger BCG tidal environments. The two central BCGs are excluded from this panel because the self-term in the $L/R^3$ proxy would otherwise dominate the dynamic range.}
+        \label{fig:delta_pblue_tidal_proxy:C}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/delta_pblue_bcg_proximity.png}
+        \caption{\Dfb\ as a function of projected distance to the nearest BCG. The trend is weaker than that seen for local GC density, but is broadly consistent with the cluster-centric result, with galaxies showing increasing blue GC population excesses with greater separation from the core BCG environment.}
+        \label{fig:delta_pblue_bcg_proximity:D}
+    \end{subfigure}
+\end{minipage}
+\caption[Environmental trends with blue-GC fraction excesses.]{Environmental trends with blue-GC fraction excesses. The four panels show \Dfb\ as a function of (a) cluster-centric radius, (b) local GC density, (c) BCG tidal proxy, and (d) BCG proximity. Filled circles indicate galaxies with finite measurements; open circles mark systems requiring positive depth-weighted effective area corrections. Dashed lines show linear fits for visual guidance only, and the horizontal line marks zero offset. Spearman rank parameters are annotated on each panel. The clearest trend is found with local GC density, while the remaining environmental axes show weaker but qualitatively consistent behavior.}
+\label{fig:env_trends_blue_f_resid}
+\end{figure}
+\clearpage
+
+\subsubsection{Summary of Environmental Tests}
+
+Overall, these tests indicate that GC color distribution in the Coma Cluster is not well described by a single global radial trend alone, but instead reflects environmentally driven changes in the relative balance of the blue and red GC subpopulations. Within the fixed-GMM framework, the blue-GC fraction excess \Dfb\ becomes bluer at larger cluster-centric radii and redder in denser or more strongly perturbed local environments, with the strongest dependence seen for the Voronoi-based local GC density. 
+% The absence of a corresponding trend in the uncorrected inner-aperture offset further shows that this signal is only revealed after accounting for the surrounding GC population. 
+Taken together, these results support the view that local environment plays a central role in shaping the observed GC color variance, while the broader cluster-scale trends remain qualitatively consistent with that same picture. We verified that these results are robust to spatial coverage, photometric depth, structural-parameter completeness, and radial definitions (Appendix~\ref{app:robustness_tests}).
+
+Several individual galaxies help to anchor these ensemble trends. NGC~4871 and IC~3968 recur among the systems with redder cluster-relative \Dfb\ and comparably strong local GC density and BCG tidal proxy measurements, making them plausible examples of environmentally processed GCSs. It is noteworthy that both NGC~4871 and IC~3968 lie west of NGC~4874 and within the approximate \psub{R}{e,GCS}\ scale of the BCG environment. Their location places them within the same projected region of enhanced local GC structure around NGC~4874, making them plausible examples of galaxies whose GC systems may be influenced by the local BCG-centered environment. We also emphasize that this is a projected association and does not by itself establish a unique causal connection.
+
+By contrast, galaxies such as LEDA~44692 and SDSS~J130008.39+275716.7 occupy similarly dense local GC environments, but without comparably red GC-population fraction excesses. This indicates that local GC density is associated with GC color variance, but does not uniquely determine it for every galaxy. NGC~4894 is also suggestive in this regard, although its deficit classification is less secure because of its proximity to the edge of the HST footprint. The environmental diagnostics thus refine the broader picture from Section~\ref{sec:GC_metallicity_to_host_metallicity} by isolating a smaller and more specific subset of galaxies whose GC color distribution appears linked to local environmental processing.
+
+In \citetaliaslinked{Pomeroy_2026a}, we identified several galaxies with deficit GC populations, some of which also showed significant spatial asymmetries in their GC distributions. Having now established that the GC color distribution also varies systematically with environment, we next ask whether these color-based signatures are accompanied by coherent directional structure within individual GCSs. In the following section, we therefore explore the relationship between GC color distribution and GCS asymmetry, in order to test whether the environmental modulation of the color distribution is linked to anisotropic spatial redistribution of the GC subpopulations.
+
+\subsection{GC Color Variance versus GCS Asymmetry}\label{sec:color_asymmetry}
+
+The environmental trends presented above show that the GC color distribution varies systematically with cluster environment, with the strongest dependence found for the local GC density field. These results, however, are ensemble trends and do not by themselves reveal whether the underlying restructuring of GCSs is spatially isotropic. We therefore turn to the directional structure of individual systems, using the asymmetry framework developed in \citetaliaslinked{Pomeroy_2026a}, to test whether variations in GC color are associated with coherent anisotropies in the spatial distributions of the blue and red subpopulations.
+
+To do so, we adapt the asymmetry statistics to operate on probability-weighted counts of $\Pblue$, rather than on simple integer GC counts, thereby constructing effective spatial tracers of the blue and red GC components. This allows us to test directly whether metallicity-dependent asymmetries are driven preferentially by the metal-poor population, which is expected to be more susceptible to environmental processing. Because these weighted statistics no longer satisfy the assumptions underlying analytic discrete-count tests, we estimate significance using permutation-based methods rather than binomial or $\chi^2$ approximations.
+
+\begin{figure}[t]
+    \centering
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Rbar_asym_DeltaPblue.png}
+        \caption{\Dfb\ as a function of the blue asymmetry strength, \Rbarblue.}
+        \label{fig:color_asym_Rbar}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{figures/paper 3/Blue_Hemi_asym_DeltaPblue.png}
+        \caption{\Dfb\ as a function of the absolute blue hemispheric asymmetry.}
+        \label{fig:color_asym_blueHemi}
+    \end{subfigure}
+    \caption[GC color distribution versus blue-subpopulation asymmetry]{GC color distribution versus blue-subpopulation asymmetry. Comparison of the blue-GC fraction excess, \Dfb, with two measures of blue-subpopulation asymmetry. Red open circles indicate galaxies with formally significant blue-subpopulation asymmetry from the permutation-based tests ($p<0.05$), while blue filled circles show the remaining galaxies. Dashed lines show robust linear fits for visual guidance only. In both panels, stronger blue-subpopulation asymmetry is associated with redder GC population excesses.}
+    \label{fig:color_asymmetry_comparison}
+\end{figure}
+
+\subsubsection{GC Color Variance and Blue-subpopulation Asymmetry}\label{ssec:blue_asymmetry}
+
+As an initial test, we compared the subset of galaxies with formally significant blue-weighted asymmetry ($p<0.05$) to those with the most extreme values of \Dfb. The overlap between these two groups is modest, indicating that the connection between GC color distribution and asymmetry is not well described as a simple coincidence of only the most extreme systems. However, when the full sample is considered as a continuous distribution, a clearer relation emerges: galaxies with stronger blue-subpopulation asymmetry tend to have GCS with redder excesses relative to the cluster mean.
+
+For consistency, we adopt the same galaxy-level sample selection used in the preceding environmental analysis and merge the resulting galaxy metrics with the asymmetry permutation results. We find a statistically significant correlation between galaxies with redder GC population excesses and the blue asymmetry strength, \Rbarblue, ($\rho=-0.43$, $p=\num{1.9e-5}$), as well as a similarly strong correlation between GCS exhibiting redder excesses and the absolute blue hemispheric asymmetry ($\rho=-0.42$, $p=\num{2.4e-5}$). These relations are shown in \cref{fig:color_asymmetry_comparison}, where robust (Huber) linear fits are overlaid for visual guidance. In both panels, red open circles indicate the eight galaxies with formally significant blue-subpopulation asymmetry, defined as $p<0.05$ in either the blue-weighted hemisphere or quadrant permutation test, where the observed blue-membership probabilities are randomly reassigned among the GC positions to estimate the chance probability of the measured asymmetry.
+
+Importantly, the galaxies with significant blue-subpopulation asymmetry remain unchanged under the high-spatial coverage and weak-correction selections defined in Section~\ref{sec:GC_col_vs_environment} and tested in Appendix~\ref{app:robustness_tests}. This indicates that the detected asymmetries are not driven by uneven footprint coverage or by the systems requiring the largest completeness corrections. The relationship of GCS asymmetry with the cluster-relative blue-GC fraction excess, \Dfb, is therefore better understood as a continuous tendency across the sample, rather than as a simple overlap between only the most extreme galaxies. Redder GCS excesses thus appear to be associated with increasingly anisotropic spatial structure in the blue GC component.
+
+% \begin{deluxetable}{lcccc}
+% \tablecaption{Comparison of Spearman rank correlations between \Dfb\ and asymmetry diagnostics.\label{tab:color_asymmetry_comparison}}
+% \tablehead{
+%     \colhead{Diagnostic} & \colhead{$N$} & \colhead{$\rho$} & \colhead{$p$} & \colhead{Slope}
+% }
+% \startdata
+% $\Rbarblue$ & 92 & $-0.430$ & $1.88\times10^{-5}$ & $-5.48_{-1.18}^{+1.84}\times10^{-1}$ \\
+% $\Rbar$ & 92 & $-0.405$ & $6.33\times10^{-5}$ & $-5.22_{-1.16}^{+1.77}\times10^{-1}$ \\
+% $\Rbarred$ & 92 & $-0.364$ & $3.66\times10^{-4}$ & $-4.71_{-1.22}^{+1.80}\times10^{-1}$ \\
+% $\Rbarblue-\Rbarred$ & 92 & $+0.044$ & 0.675 & $1.37_{-2.85}^{+2.97}\times10^{-1}$ \\
+% \enddata
+% \tablecomments{Columns give the asymmetry diagnostic, the number of galaxies used in the comparison, the Spearman rank coefficient $\rho$, and the corresponding $p$-value. Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling.}
+% \end{deluxetable}
+
+\subsubsection{Comparison of GC Color Variance to Red Subpopulation Asymmetry}\label{ssec:red_blue_compare}
+Having identified a strong anti-correlation between the blue-GC fraction excess, \Dfb\ and the blue asymmetry strength, \Rbarblue, we now look to make a similar comparison with the red asymmetry strength, \Rbarred. We again use the galaxy metrics and the asymmetry results to perform this comparison. We find the anti-correlation with \Dfb\ is strongest for the blue-weighted asymmetry strength, but similar anti-correlations are also present for the full-sample and red-weighted asymmetry strengths. Specifically, we find $\rho=-0.43$ for \Rbarblue, compared with $\rho=-0.41$ for the unweighted $\Rbar$ and $\rho=-0.36$ for \Rbarred. By contrast, the difference \Rbarblue-\Rbarred shows no significant relation with \Dfb. This suggests that increasingly red GC population excesses are associated with greater anisotropy in the GCS more generally, although the strongest coupling is seen in the blue component rather than in a purely differential blue-minus-red signal. This result is summarized in Table~\ref{tab:color_asymmetry_comparison}.
+
+\begin{table}[ht]
+\centering
+\caption[Comparison of Spearman rank parameters for asymmetry trends.]{Comparison of Spearman rank parameters for asymmetry trends. Correlations between \Dfb\ and asymmetry diagnostics.}
+\label{tab:color_asymmetry_comparison}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\doubletoprule
+Diagnostic & $N$ & $\rho$ & $p$ & Slope \\
+\midrule
+$\Rbarblue$ & 92 & $-0.430$ & $1.88\times10^{-5}$ & $-5.48_{-1.18}^{+1.84}\times10^{-1}$ \\
+$\Rbar$ & 92 & $-0.405$ & $6.33\times10^{-5}$ & $-5.22_{-1.16}^{+1.77}\times10^{-1}$ \\
+$\Rbarred$ & 92 & $-0.364$ & $3.66\times10^{-4}$ & $-4.71_{-1.22}^{+1.80}\times10^{-1}$ \\
+$\Rbarblue-\Rbarred$ & 92 & $+0.044$ & 0.675 & $1.37_{-2.85}^{+2.97}\times10^{-1}$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+Columns give the asymmetry diagnostic, the number of galaxies used in the comparison, the Spearman rank coefficient $\rho$, and the corresponding $p$-value.
+Quoted uncertainties represent $1\sigma$ confidence intervals derived from bootstrap resampling.
+}
+\end{table}
+
+% Have taken out this figure as it does not add a great deal to the overall conclusion. However - keep it for the thesis.
+% \begin{figure*}[t]
+%     \centering
+%     \begin{subfigure}[t]{0.315\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{Rbarblue_asym_DeltaPblue_log_env_Resid.png}
+%         \caption{Blue asymmetry strength, $\Rbarblue$ as a function of residual color variance.}
+%         \label{fig:color_asym_blue}
+%     \end{subfigure}\hfill
+%     \begin{subfigure}[t]{0.315\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{Rbar_asym_DeltaPblue_log_env_Resid.png}
+%         \caption{Unweighted asymmetry strength, $\Rbar$ as a function of residual color variance.}
+%         \label{fig:color_asym_full}
+%     \end{subfigure}\hfill
+%     \begin{subfigure}[t]{0.315\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{Rbarred_asym_DeltaPblue_log_env_Resid.png}
+%         \caption{Red asymmetry strength, $\Rbarred$ as a function of residual color variance.}
+%         \label{fig:color_asym_red}
+%     \end{subfigure}
+%     \caption[Comparison of asymmetry-strength correlations with environmentally regressed GC color variance]{Comparison of asymmetry-strength correlations with environmentally regressed GC color variance. Panels show $\log\psub{\Sigma}{GC}$ regressed \Dfb\ compared with blue-weighted, unweighted, and red-weighted asymmetry strength. In each panel, purple open circles indicate galaxies with formally significant blue-subpopulation asymmetry from the permutation-based tests ($p<0.05$), while filled circles indicate the remaining galaxies. Dashed lines show robust linear fits for visual guidance only, and the horizontal solid line marks zero residual. The differential blue-red measure showed no significant correlation and is not included here.}
+%     \label{fig:color_asymmetry_threepanel}
+% \end{figure*}
+
+\subsubsection{Comparison of GC Color Variance with GC-deficit Systems}
+
+We further compare the GC color-variance and asymmetry diagnostics with the sample identified in \citetaliaslinked{Pomeroy_2026a} as \SN\ non-detections and upper-limit systems. This sample represents galaxies with unusually deficient or only weakly detected GC populations relative to the fiducial luminosity-based expectation.
+
+This comparison reveals a mixed picture. Galaxies in the \SN\ non-detection / upper-limit sample show systematically redder GC-population excesses than the remainder of the sample (median $-0.234$ versus $+0.013$; Mann–Whitney $p=0.002$). By contrast, neither the blue-weighted nor the unweighted asymmetry strengths are enhanced in the deficient subset, and only one deficient galaxy (NGC~4898A) shows formally significant blue-subpopulation asymmetry. This suggests that GC deficiency and GC color distribution are more closely linked than GC deficiency and directional asymmetry: deficiency appears to trace a broader reduction in the blue GC subpopulation, whereas strong asymmetry may represent a more specific signature of spatially anisotropic or more recently imprinted environmental processing.
+
+% Have taken out this subsection as it does not add a great deal to the overall conclusion. However - keep it for the thesis.
+% 
+% \subsection{Relationship between Color-variance and Asymmetry after Environmental Regression} \label{ssec:col_var_asymm_post_env_regression}
+% From our environment tests, we know that \Dfb\ correlates strongly with the local GC density, and from the asymmetry tests, we have also seen a correlation with \Dfb. We now want to test if asymmetry is just another manifestation of the same environmental trend, or whether it carries additional information beyond environment.
+
+% We again calculate a robust Huber fit of the residual blue-GC fraction, \Dfb, to the local GC density $\log\psub{\Sigma}{GC}$, as used in Section~\ref{ssec:local_env}. From this regression, we obtain residuals \Dfb\ to the most significant environmental correlation, and then perform further Spearman rank tests of this residual to the unweighted and color subpopulation membership asymmetries, $\Rbar$, $\Rbarblue$, and $\Rbarred$, respectively. These results are shown in \cref{fig:color_asymmetry_threepanel}. The residuals from this fit remain significantly anti-correlated with blue-subpopulation asymmetry, both for the blue asymmetry strength ($\rho=-0.30$, $p=0.003$) and for the absolute blue hemispheric asymmetry ($\rho=-0.29$, $p=0.005$). We also find weaker but still significant residual trends for the unweighted ($\rho=-0.26$, $p=0.013$) and red-weighted  ($\rho=-0.23$, $p=0.027$) asymmetry strengths. This indicates that the asymmetry relation is not solely a directional reflection of the local-density trend, but instead carries additional information about the restructuring of GCSs beyond that encoded by environment alone.
+
+\subsubsection{Summary of Color Variance Correlations}
+
+In this section, we have explored the relation between GC color distribution in Coma galaxy GCSs and both environmental and structural diagnostics, including blue- and red-subpopulation asymmetry measures. We also compared the color-variance results with the subset of galaxies previously identified as having unusually deficient or only weakly detected GC populations. Overall, we find that GCS asymmetry correlates continuously with changes in the GC color mix, and that deficient GC systems also tend to show redder color-variance relative to the cluster mean. However, we find no significant evidence that GC deficiency is generally associated with strong directional asymmetry. Taken together, these results suggest that GC deficiency, color-mix shifts, and asymmetry are related, but not interchangeable, signatures of environmental processing in the Coma Cluster. 
+% After regressing out the strongest environmental correlation, the relation between GC color variance and GCS asymmetry remains significant, indicating that the asymmetry and local-density diagnostics trace related, but not identical, aspects of the same broader process.
+
+Individual galaxies help to anchor this interpretation. NGC~4871 and IC~3968, which already emerged in the environmental tests, also show elevated asymmetry metrics, making them plausible examples of systems in which local environmental processing has affected both the GC color distribution and the spatial structure of the GCS. More broadly, the deficient subset remains heterogeneous, reinforcing the conclusion that GC deficiency, color-bimodality suppression, and directional asymmetry are related, but do not correspond one-to-one.
+
+We validated that the asymmetry measurements are robust to reasonable changes in aperture radius, and we find that strongly asymmetric systems remain stable across the tested radial range (Appendix~\ref{app:asymmetry_robustness}).
+
+\subsection{Discussion}\label{sec:p3_results_discuss}
+
+In this study, we examined how the color distribution of GCSs in the Coma Cluster varies with environment, extending our previous work, which focused primarily on GC number counts and spatial structure \citepaliaslinked{Pomeroy_2025,Pomeroy_2026a}. While those earlier analyses already suggested substantial environmental processing, the additional color-based diagnostics presented here provide a more complete picture of how different aspects of GC systems respond to the dense cluster environment.
+
+\subsubsection{Summary of the Empirical Picture}
+
+We began with a broad first-pass diagnostic, comparing the median GC color to host-galaxy color. Although this relation follows the expected overall trend, the substantial intrinsic scatter shows that the median GC color alone is not sufficiently selective for isolating the systems of greatest interest. 
+
+We therefore defined the blue-GC fraction excess, \Dfb, as the difference between the background-corrected mean blue-component probability of a galaxy's GC system and the corresponding Coma-wide reference value. Using this metric, we identified correlations with several environmental tracers, including projected cluster-centric radius, BCG proximity, and the BCG tidal proxy, with the strongest dependence found for the local GC density. We then extended the asymmetry analysis into the color domain, and found that while GCS asymmetry also correlates with color distribution, the galaxies most strongly implicated by each diagnostic are only partly overlapping. Thus, the combined suite of GC deficiency, color-mix suppression, and asymmetry does not correspond one-to-one.
+
+Taken together, these results suggest that the GC color distribution is environmentally modulated in the Coma core, but that the associated structural and deficiency signatures are only partly overlapping.
+
+This empirical picture is consistent with results from nearby cluster studies, particularly Virgo and Fornax, where GC systems correlate with host-galaxy luminosity, color, and stellar mass, but also show diversity that cannot be reduced to a single host parameter \citep{Peng_2006,Peng_2008}. Work on GC systems across Virgo, Fornax, and Coma has similarly emphasized that present-day GCS properties reflect the evolutionary history of their hosts, including environmental processing and local cluster structure \citep{DeBortoli_2022,Prole_2019}. The combination of color-mix, asymmetry, and deficiency diagnostics used here therefore follows naturally from the broader picture that GC systems encode both host-galaxy scaling relations and environmental history.
+
+\subsubsection{Interpretation of the Environmental Signal}
+
+The strongest environmental trend is associated with local GC density, while trends with cluster-centric radius and projected BCG distance are present but weaker. In practical terms, galaxies in the densest projected GC environments are much more likely to show blue-GC fraction deficits. The incidence of such deficits rises from $21\%$ in the lowest quartile of local GC density to $75\%$ in the highest quartile, while the median \Dfb\ changes sign from a blue-GC excess to a blue-GC deficit. In other words, dense local GC environments are where the blue, metal-poor GC component shows the clearest relative deficiency, consistent with preferential environmental processing of the extended blue population.
+
+Additionally, this suggests that local- and intermediate-scale environments are more directly relevant than any single global cluster metric. This interpretation is consistent with stripping or redistribution acting on GC populations within the dense, BCG-dominated core of Coma.
+
+The relative weakness of the cluster-centric trends has a broader dynamical implication. If the GC population in the Coma core were fully virialized, within a relaxed cluster potential, one might expect the strongest color-mixture signal to be organized primarily by radius from a well-defined cluster center. Instead, the dependence on projected radius is modest for all center definitions, while the strongest trend is with the local GC density environment. This behavior is consistent with the long-established view that the Coma core is dynamically complex and substructured, with the two dominant galaxies, NGC~4874 and NGC~4889, associated with distinct components of the central environment \citep[\eg][]{Colless_1996,Biviano_1996,Gerhard_2007}. Our result therefore suggests that the GC color distribution has not been erased into a smooth, virialized cluster-scale pattern, but instead retains sensitivity to local and BCG-scale structure. This interpretation is also consistent with the wide-field GC maps of Coma, which show that intracluster GC populations are spatially extended and structured rather than simply associated with a single central galaxy \citep[\eg][]{Peng_2011,Madrid_2018}.
+
+At the same time, the different diagnostics do not select the same galaxies. 
+For example, several deficient systems, including IC~3998 and NGC~4872, have redder GC population excesses but exhibit no formally significant blue-GC asymmetry. Conversely, systems such as NGC~4908 and NGC~4875 show formally significant
+blue-GC subpopulation asymmetry without exhibiting the strongest suppression of their blue GC component. Similarly, SDSS~J130008.39+275716.7 and LEDA~126771 lie in dense GC environments, but exhibit a \Dfb\ which shows little departure from the mean cluster color distribution. This variety indicates that the signatures of environmental processing are related, but do not correspond one-to-one.
+
+A natural interpretation is that the different diagnostics trace different aspects, geometries, or timescales of the same broader process. GC deficiency may reflect cumulative GC loss from the host system; negative \Dfb\ may trace preferential suppression of the more extended blue-population component; asymmetry may reflect directional or relatively recent restructuring; and the environmental metrics may trace present-day or local forcing more directly than the integrated stripping history.
+
+This interpretation is consistent with the established view that metal-poor, blue GC populations are generally more spatially extended than their metal-rich, red counterparts, making them more susceptible to environmental effects that act from the outside inward \citep[\eg][]{Sanchez-Janssen_2012,Hudson_2018,Cantiello_2018}. It also echoes results from Virgo and Fornax, where GCS properties depend on host mass but retain additional sensitivity to dense environments and tidal fields \citep{Peng_2008,Liu_2019}. The stronger association of \Dfb\ with local GC density and BCG-related metrics therefore supports an interpretation in which the Coma-core signal is locally structured, rather than a simple radial dependence on cluster-centric distance.
+
+\subsubsection{Illustrative Galaxy Systems in the Coma Core}\label{ssec:Coma_illustrative_context}
+
+It is useful to connect the ensemble trends above with specific astrophysical systems, and we therefore highlight a small number of galaxies that recur across multiple diagnostics. These examples are not intended as an exhaustive census, but rather as representative cases that illustrate how GC color distribution, asymmetry, deficiency, and local environment combine in practice. Several of the galaxies highlighted in \citetaliaslinked{Pomeroy_2026a} as GC-deficient or structurally asymmetric systems also remain useful points of comparison here, because they allow us to ask whether the same galaxies show evidence for changes in GC color distribution. \cref{fig:Coma_illustrative_context} provides the spatial context for these illustrative systems within the Coma core, showing that the galaxies highlighted by the different diagnostics occupy the same broad BCG-dominated environment, but are not distributed identically with respect to NGC~4874 and NGC~4889.
+
+NGC~4871 and IC~3968 are among the clearest recurring systems across the diagnostics. Both lie west of NGC~4874, within the approximate \psub{R}{e,GCS} scale of the BCG environment, and both show negative \Dfb\ together with relatively strong local GC density and BCG tidal-proxy measurements. Importantly, they also exhibit elevated levels of GCS asymmetry. Taken together, these characteristics make them plausible examples of systems whose GC populations have been shaped by environmental processing in the dense BCG-dominated core. Spatially, these and the other recurring systems are concentrated in the immediate BCG-core environment, as indicated in \cref{fig:Coma_illustrative_context} by the unfilled circle symbols.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.76\linewidth]{figures/paper 3/Coma_context.png}
+    \caption[Illustrative galaxy systems in the Coma core, overlaid on an optical image.]{Illustrative galaxy systems in the Coma core, overlaid on an optical image. Symbols mark the galaxies discussed in Section~\ref{ssec:Coma_illustrative_context}, grouped into recurring multi-diagnostic systems, partial-overlap systems, and GC deficient / \citetaliaslinked{Pomeroy_2026a} comparison systems. The two central BCGs, NGC~4874 and NGC~4889, are also shown. The map provides spatial context for the discussion by illustrating that the galaxies highlighted by the different diagnostics occupy the same dense core environment, but are not spatially coincident in a one-to-one way. North is up and east is left.}
+    \label{fig:Coma_illustrative_context}
+\end{figure}
+
+A second group of galaxies shows only partial overlap among the diagnostics. For example, SDSS J125915.58+275356.9 and SDSS J130042.56+280658.6 exhibit negative \Dfb\ together with relatively strong GCS asymmetry, but do not stand out comparably in the other environmental metrics. Conversely, systems such as LEDA~44692 and SDSS~J130008.39+275716.7 occupy relatively harsh local environments and show strong asymmetry or local GC density signatures, but do not exhibit the reddest GCS excesses. These cases illustrate that local environment, color-mix suppression, and directional restructuring are connected, but not interchangeable. Compared to the recurring systems, the partial-overlap systems occupy related, but distinct positions (see \cref{fig:Coma_illustrative_context}, unfilled squares) helping to illustrate the diagnostics do not select the same galaxies one-to-one.
+
+The deficient subset provides a further point of contrast. Galaxies such as IC~4030, IC~4033, and IC~4040 are all classified as GC-deficient systems \citepaliaslinked[see][]{Pomeroy_2026a}, yet they do not exhibit a uniform combination of color-mix and asymmetry signatures. This indicates that GC deficiency is not simply equivalent to strong directional restructuring of the system. Instead, deficiency appears to trace one aspect of environmental processing, likely related to cumulative GC loss, while the color-variance and asymmetry diagnostics remain sensitive to different facets of the same broader process. NGC~4894 is also suggestive in this context, although its deficit classification is less secure because of its proximity to the edge of the HST footprint. More broadly, GC-deficient galaxies such as NGC~4875, IC~3976, and IC~4040 provide useful continuity with \citetaliaslinked{Pomeroy_2026a}: they continue to appear as unusual systems, but not all in the same way, as illustrated in \cref{fig:Coma_illustrative_context} by the unfilled triangle symbols, reinforcing the conclusion that GC deficiency, metallicity-mix variation, and structural asymmetry are related but non-identical aspects of environmental processing.
+
+Case studies of GCS in individual galaxies have long been used as tracers of galaxy assembly and environmental processing, with studies in Virgo, Fornax, and other nearby clusters showing that tidal stripping, halo overlap, and interaction history can leave system-specific signatures in GC richness, spatial structure, and subpopulation properties \citep[\eg][]{Bekki_2003,Coenda_2009,Forbes_2018a,DeBortoli_2022}. The illustrative systems discussed here are therefore not intended as isolated anomalies, but as examples of how the ensemble environmental trends manifest at the level of individual galaxies in the dense Coma core.
+
+\subsubsection{Implications for Environmental Stripping in the Coma Cluster}
+
+Throughout our analysis, the blue GC population---as the more spatially extended and more weakly bound component of galaxy GCSs---emerges as the subpopulation most sensitive to environmental processing in the Coma core. The clearest signatures and strongest correlations are associated with local GC background density and with BCG-related tidal influence, while trends with cluster-centric position are weaker and more dependent on the adopted center definition.
+
+This pattern suggests that the dominant environmental modulation is not driven by cluster-centric radius alone, nor by the smooth global cluster potential in isolation. Instead, the observed trends are more consistent with processing in the locally dense, structured core environment, where strong tidal fields, halo overlap, and repeated interactions with neighboring massive systems are expected to act most efficiently on the loosely bound outer GC population. In this picture, blue GCs provide a particularly sensitive tracer of early or ongoing environmental stripping, because they are preferentially affected before similar signatures become as apparent in the more centrally concentrated red population.
+
+At the same time, the variation from system to system implies that this processing is not described by a single uniform channel. Rather, the impact of the Coma core environment likely depends on local configuration, orbital history, and proximity to the dominant galaxies, so that the observed signal reflects a combination of deficiency, redistribution, and mixing within the overlapping halo environment of the cluster center.
+
+This picture is consistent with studies of intracluster light and intracluster GC populations, which identify the diffuse cluster component as material redistributed from galaxy outskirts through tidal stripping, interactions, and halo overlap \citep[\eg][]{West_1995,Williams_2007,Lee_2010b,Contini_2021}. In the Coma Cluster, the high and spatially varying GC background observed in HST imaging has been interpreted as including a significant intracluster GC component \citep{Madrid_2018,Amorisco_2018}, reinforcing the idea that the dense core contains material no longer cleanly associated with individual galaxy halos. The preferential response of the blue GC population found here therefore fits naturally within a stripping scenario, in which the extended metal-poor component is most readily removed, redistributed, or mixed into the broader cluster-core environment.
+
+The results presented here therefore support a scenario in which the dense, BCG-dominated core of Coma plays a central role in reshaping GC systems through locally driven environmental processes.
+
+\subsubsection{Caveats and Future Work}
+Although our robustness tests give us confidence in the main results, several limitations of the present analysis should be kept in mind.
+
+All environmental distances considered here---including cluster-centric radius and BCG proximity---are projected quantities. As a result, any underlying three-dimensional relations are necessarily blurred by line-of-sight superposition. This does not invalidate the observed trends, but it likely introduces additional scatter and weakens the direct correspondence between the measured diagnostics and the true physical scale of the environmental interaction.
+
+The BCG tidal proxy used as an intermediate-scale metric is likewise a relative quantity rather than a calibrated tidal field. This is, however, by design: the diagnostic is intended as a simple comparative measure of the gravitational environment around the BCGs, complementing the cluster-centric metrics while remaining sensitive to local structure in the cluster core.
+
+During initial tests, we found that many systems contained too few GCs for independent two-component Gaussian fits to individual GCS color distributions to be reliable. We therefore adopted a fixed cluster-wide GMM framework, propagating its improved stability into the environmental analysis, as outlined in Appendix~\ref{app:gmm_methodology}.
+
+Despite the high quality of the HST data used in this study, the analysis remains limited by the uneven footprint and heterogeneous depth of the multi-program imaging. Such limitations are common in studies of GC systems in dense cluster environments, where projection effects, incomplete spatial coverage, and the difficulty of associating GCs with individual host galaxies can complicate interpretation \citep[\eg][]{Peng_2011,Durrell_2014}. In particular, the presence of intracluster GC populations and overlapping galaxy halos makes it challenging to disentangle bound and unbound components using photometric data alone. Nevertheless, these effects have been accounted for as fully as possible within the present methodology, and the associated robustness tests indicate that they do not drive the main conclusions.
+
+Future progress will require observations that reduce these ambiguities directly. Wider-area, deeper, and more homogeneous imaging---for example from future facilities such as the Nancy Grace Roman Space Telescope---would improve spatial coverage and reduce sensitivity to footprint geometry. Spectroscopic follow-up and velocity information would also help separate projection effects, better constrain the dynamical environments of the host galaxies, and improve GC-host association in regions where halos overlap strongly.
+
+% A useful future extension would be to treat the cluster center as a free parameter and identify the location that maximizes the strength of the observed cluster-centric environmental trends. Comparing such an empirically optimized center with standard definitions such as the X-ray peak, SZ peak, and BCG midpoint could help clarify whether the relevant environmental modulation is most naturally associated with the global cluster potential, the joint BCG-dominated core, or a more local tidal or density structure.
+
+\subsection{Conclusions}\label{sec:p3_conclusion}
+
+We carried out our analysis using a dataset of GCs and brighter galaxies within the central \qty{1}{\mega\parsec} of the Coma Cluster, incorporating hundreds of galaxies in the region of the dual BCGs, NGC~4874 and NGC~4889. Although our initial broad diagnostic of median GC color relative to host-galaxy color follows the canonical mass--metallicity trend, substantial residual scatter remains after regression, motivating a search for environmental correlations in the color distribution of the GC populations.
+
+To investigate this further, we examined the diagnostic \Dfb, which traces the blue GC subpopulation fraction relative to the cluster mean, as a function of environmental metrics spanning multiple scales. These included global cluster-centric measures based on several physically motivated center definitions, an intermediate-scale BCG tidal proxy, and a local GC density signal. We also extended the asymmetry analysis from our previous study into the color domain, finding, as expected, that blue-subpopulation asymmetry correlates more strongly with color distribution than either the unweighted GC population or the red subpopulation.
+
+Our results show that the blue GC subpopulation is the most sensitive tracer of environmental processing in the Coma core. The strongest correlations are associated with local GC density and BCG-related environment, while the cluster-centric trends are weaker in comparison and depend to some extent on the adopted center definition. The weak dependence of the blue fraction excess on any single cluster-center definition suggests that the GC color distribution in the Coma core is not organized by a virialized, centrally symmetric cluster potential, but instead retains a dominant imprint of local and BCG-scale substructure. Although all of these metrics show some level of correlation with the color-mix signal, the sets of systems highlighted by each are not identical, suggesting that they trace related but distinct aspects of the dense-core environment rather than a single one-parameter effect.
+
+Overall, we find that the blue-GC fraction excess is environmentally structured across the Coma core, and is more consistent with structured local environmental processing than with a simple smooth, radially isotropic cluster effect. In this picture, the blue GC population provides the clearest signature of environmental influence, consistent with the expectation that the more spatially extended, metal-poor component is likely to be the most vulnerable to stripping, redistribution, and mixing in the dense cluster core.
+
+% \subsection*{Acknowledgments}
+\notasection{2}{Acknowledgments}
+% We thank the anonymous referee for a prompt and constructive report that helped us to improve this paper.
+%
+We thank Blanca O. Garcia and Katrina Martinez, at The University of Texas Rio Grande Valley, for their help and support for this project.
+
+Based on observations made with the NASA/ESA Hubble Space Telescope, obtained at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS5-26555. These observations are associated with programs GO 10861, 11711, 12918. 
+
+This research has made use of the NASA Astrophysics Data System Bibliographic services (ADS), funded by NASA under Cooperative Agreement 80NSS-C21M00561. 
+
+This research has made use of the SIMBAD database, operated at Centre de Donn\'{e}es astronomiques de Strasbourg (CDS), Strasbourg, France \citep{Wenger_2000}.
+
+Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions.  SDSS-IV acknowledges support and resources from the Center for High Performance Computing  at the University of Utah. The SDSS website is \url{https://www.sdss4.org/}.
+
+% This work is supported by the National Science Foundation under Cooperative Agreement PHY-2019786 (The NSF AI Institute for Artificial Intelligence and Fundamental Interactions, \url{http://iaifi.org/}).
+
+All the {\it HST} data used in this paper can be found in MAST: \dataset[10.17909/T97P46]{http://dx.doi.org/10.17909/T97P46} \citep{STSCI_MAST}.
+
+\software{Astropy \citep{astropy:2013, astropy:2018, astropy:2022}, astroquery \citep{Ginsburg_2019}, matplotlib \citep{Hunter_2007}, numpy \citep{harris_c_r_2020}, pandas \citep{mckinney_2010}, phoutils \citep{Bradley_2025}, scipy \citep{scipy_2020}, scikit-learn \citep{scikit-learn},  statsmodels, \citep{statsmodels_2010}}
+
+% \clearpage
+\subsection*{Appendix A. Use of Non-parametric Statistical Tests and Regression}\label{app:Spearman_Mann_Whitney_Huber}
+\addcontentsline{toc}{subsection}{Appendix A. Use of Non-parametric Statistical Tests and Regression}
+
+% \subsection{Use of Non-parametric Statistical Tests and Regression}\label{app:Spearman_Mann_Whitney_Huber}
+\subsubsection{Spearman Rank}
+Rank-based statistics are used throughout this analysis because several of the quantities considered here are not expected to obey simple Gaussian statistics, and the relations of interest are often more naturally interpreted as monotonic trends than as strictly linear ones. In this setting, Spearman rank coefficients provide a robust measure of association that is less sensitive than Pearson correlations to outliers, non-linearity, and heteroscedastic scatter, while still capturing the presence and sign of systematic trends across the galaxy sample. In this study, we use the \texttt{scipy.stats} implementation of a Spearman rank \citep{scipy_2020}.
+
+\subsubsection{Mann–Whitney rank-sum}
+For comparisons between predefined subsamples, we adopt the Mann–Whitney rank-sum test \citep{mann_1947}. This test assesses whether the values in one group tend to be systematically higher or lower than those in another, without assuming normal underlying distributions or equal variances. It is therefore well suited to the present dataset, where the relevant subsamples are often unequal in size and where a small number of systems can occupy the tails of the distribution. Together, these non-parametric methods provide a conservative statistical framework for evaluating the significance of both continuous environmental trends and subgroup differences. In this study, we use the \texttt{scipy.stats} implementation of a Mann-Whitney test \citep{scipy_2020}.
+
+\subsubsection{Huber Regressor}
+The linear trend lines shown in several figures are estimated using a Huber regressor \citep{Huber_1981}, which provides a robust compromise between ordinary least-squares fitting and fully outlier-resistant methods. In the present dataset, a small number of galaxies can lie far from the main locus because of measurement uncertainty, environmental complexity, or genuinely unusual GC properties. A standard least-squares fit can be disproportionately influenced by such systems, potentially giving a misleading impression of the underlying trend followed by the bulk of the sample. The Huber regressor mitigates this by behaving like a least-squares estimator for points close to the main relation, while down-weighting points with large residuals. This makes it well suited to our analysis, where the goal is to characterize the dominant population-level trend without allowing a small number of extreme systems to determine the fitted slope. In this paper, we use the \texttt{Scikit-learn} Python implementation of the Huber regressor \citep{scikit-learn}.
+
+\subsection*{Appendix B. Median GC to Host Galaxy Color - High-coverage Validation} \label{app:median_gc_gal_color_support_validation}
+\addcontentsline{toc}{subsection}{Appendix B. Median GC to Host Galaxy Color - High-coverage Validation}
+
+% \section{Median GC to Host Galaxy Color - High-coverage Validation}
+% \label{app:median_gc_gal_color_support_validation}
+The median GC color–host galaxy color (see main text \cref{fig:median_gc_color_to_gal} and Section~\ref{sec:GC_metallicity_to_host_metallicity}) is primarily a descriptive diagnostic based on inner-aperture median colors, so it does not require the same effective-area background treatment as the environment-dependent background-subtracted metrics otherwise used throughout. However, because partial footprint coverage and spatially varying depth could still affect the representativeness of the sampled inner GC population, the stability of this diagnostic was checked on a high-coverage subset.
+
+This subset was defined by requiring valid adopted \Reff\ values and strong geometric footprint coverage in both the inner science aperture and the background annulus, with the fractional footprint coverage $\psub{f}{cov}\geq0.8$ in both the inner aperture and background annulus. Galaxies outside the usable footprint or with only partial spatial coverage were excluded. This test isolates the systems for which the inner GC population and surrounding annular region are most completely sampled.
+
+The result of this validation, comparing the values from the initial testing with the high-coverage subset of galaxies, are shown in Table~\ref{tab:diagnostic_high_support_validation}.
+
+\begin{table}
+\centering
+\caption[Comparison of diagnostic correlation coefficients between datasets.]{Comparison of diagnostic correlation coefficients between datasets. The full sample and high-coverage subset are compared.}
+\label{tab:diagnostic_high_support_validation}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{lcccc}
+\doubletoprule
+Variable pair & \multicolumn{2}{c}{Pearson} & \multicolumn{2}{c}{Spearman} \\ \addlinespace[0.1em]
+              & (full) & (high) & (full) & (high) \\ [0.3em]
+\midrule
+Host galaxy color vs. median GC color      & $+0.225$ & $+0.224$ & $+0.368$ & $+0.336$ \\
+Host galaxy $V$ mag. vs. median GC color   & $-0.327$ & $-0.309$ & $-0.396$ & $-0.358$ \\
+Host galaxy color vs. GC color residual    & $+0.175$ & $+0.175$ & $+0.198$ & $+0.145$ \\
+Host galaxy $V$ mag. vs. GC color residual & $+0.000$ & $-0.000$ & $-0.076$ & $-0.053$ \\
+Median GC color vs. GC color residual      & $+0.945$ & $+0.951$ & $+0.924$ & $+0.930$ \\
+Host galaxy color vs. host galaxy $V$ mag. & $-0.182$ & $-0.184$ & $-0.495$ & $-0.558$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+% \renewcommand{\arraystretch}{1.0}
+\tablecomments{The high spatial coverage subset includes galaxies with valid adopted $R_e$ values and strong geometric footprint coverage in both the inner aperture and background annulus, with $f_{\mathrm{cov}}\ge0.8$. The similarity between the full-sample and high-coverage coefficients shows that the diagnostic relations are stable to this stricter footprint-coverage cut.}
+% \textsc{Note}---The high spatial coverage subset includes galaxies with valid adopted $R_e$ values and strong geometric footprint coverage in both the inner aperture and background annulus, with $f_{\mathrm{cov}}\ge0.8$. The similarity between the full-sample and high-coverage coefficients shows that the diagnostic relations are stable to this stricter footprint-coverage cut.}
+\end{table}
+
+In summary, recomputing the diagnostic relations for the high-spatial coverage subset yields correlation coefficients very similar to those of the full sample, indicating that the median GC color–host galaxy color trends are not materially affected by the stricter footprint-coverage cut.
+
+\subsection*{Appendix C. Fixed GMM Methodology and Blue-fraction Estimation} \label{app:gmm_methodology}
+\addcontentsline{toc}{subsection}{Appendix C. Fixed GMM Methodology and Blue-fraction Estimation}
+
+% \subsection{Fixed GMM Methodology and Blue-fraction Estimation}\label{app:gmm_methodology}
+
+To characterize the relative contribution of blue and red GC subpopulations, we adopted a fixed color-mixture model based on the cluster-wide CMD analysis of \citetaliaslinked{Pomeroy_2025}. The purpose of this approach was not to re-fit an independent two-component model for every galaxy, but to propagate a stable description of the Coma GC color bimodality into the later environmental analysis. This is important because fully free two-Gaussian fits become unstable in low-$N$ samples, where the inferred component means, widths, and mixture weights can vary substantially due to noise alone.
+
+% \renewcommand{\arraystretch}{1.2}
+% \begin{deluxetable}{cccccc}
+% \centering
+% % \tabletypesize{\scriptsize}
+% \tablecaption{Fixed Gaussian-mixture parameters used to compute \Pblue\ as a function of F814W magnitude, adopted from \citetaliaslinked{Pomeroy_2025}.\label{tab:fixed_GMM_params}}
+% \tablehead{
+% 	\colhead{Magnitude range} & \colhead{$\psub{\mu}{b}$} & \colhead{$\psub{\sigma}{b}$} & \colhead{$\psub{\mu}{r}$} & \colhead{$\psub{\sigma}{r}$} & \colhead{$\psub{w}{b}$} \\ 
+% 	\colhead{(mag)} & \colhead{(mag)} & \colhead{(mag)} & \colhead{(mag)} & \colhead{(mag)} &   
+% }
+% \startdata
+%     $<23.0$ & \multicolumn{5}{c}{See note.} \\    
+% 	23.0 - 24.0 & 1.58 & 0.30 & 1.76 & 0.19 & 0.54 \\
+%     24.0 - 25.0 & 1.51 & 0.15 & 1.68 & 0.23 & 0.59 \\
+%     25.0 - 26.0 & 1.46 & 0.18 & 1.67 & 0.25 & 0.55 \\
+%     26.0 - 27.0 & 1.40 & 0.22 & 1.64 & 0.28 & 0.57 
+% \enddata
+% \tablecomments{For $\mathrm{F814W}<23$, no fiducial two-component mixture is adopted; these objects are treated separately and are not assigned the same fixed-bin \Pblue\ values used for the main analysis.}
+% \end{deluxetable}
+
+The color variable used throughout is (F475W-F814W), with the magnitude dependence described in bins of F814W. For each magnitude bin, \citetaliaslinked{Pomeroy_2025} provided fixed values for the blue and red Gaussian means and dispersions, together with the corresponding blue-component prior weight, a summary of which is given in Table~\ref{tab:fixed_GMM_params}. Given a GC candidate with color $\vsub{c}{i}$, the posterior probability of belonging to the blue component was then computed as
+\begin{equation*}
+P_{{\rm blue},i} =
+\frac{\psub{w}{b}\,\mathcal{N}(\vsub{c}{i}\mid \psub{\mu}{b},\psub{\sigma}{b}^2)}
+{\psub{w}{b}\,\mathcal{N}(\vsub{c}{i}\mid \psub{\mu}{b},\psub{\sigma}{b}^2) + (1-\psub{w}{b})\,\mathcal{N}(\vsub{c}{i}\mid \psub{\mu}{r},\psub{\sigma}{r}^2)}.
+\end{equation*}
+Thus, each object contributes fractionally to the inferred blue population according to its location in color space relative to the fixed blue and red loci.
+
+\renewcommand{\arraystretch}{1.2}
+\begin{table}[t]
+\centering
+\caption[Fixed Gaussian-mixture parameters]{Fixed Gaussian-mixture parameters. Values used to compute \Pblue as a function of F814W magnitude, adopted from \citetaliaslinked{Pomeroy_2025}.}
+\label{tab:fixed_GMM_params}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{cccccc}
+\doubletoprule
+Magnitude range & $\psub{\mu}{b}$ & $\psub{\sigma}{b}$ & $\psub{\mu}{r}$ & $\psub{\sigma}{r}$ & $\psub{w}{b}$ \\
+(mag)           & (mag)            & (mag)               & (mag)            & (mag)               &                 \\
+\midrule
+$<23.0$      & \multicolumn{5}{c}{See note.} \\
+$23.0$--$24.0$ & 1.58 & 0.30 & 1.76 & 0.19 & 0.54 \\
+$24.0$--$25.0$ & 1.51 & 0.15 & 1.68 & 0.23 & 0.59 \\
+$25.0$--$26.0$ & 1.46 & 0.18 & 1.67 & 0.25 & 0.55 \\
+$26.0$--$27.0$ & 1.40 & 0.22 & 1.64 & 0.28 & 0.57 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+For $\mathrm{F814W}<23$, no fiducial two-component mixture is adopted; these objects are treated separately and are not assigned the same fixed-bin blue-membership probabilities, \Pblue, used for the main analysis.
+}
+\end{table}
+
+Galaxy-level blue-fraction metrics were then derived from these precomputed probabilities. In the fiducial implementation, the effective blue fraction is estimated by the mean posterior blue probability,
+\begin{equation*}
+\psub{f}{b} \equiv \meanPblue = \frac{1}{N}\sum_{i=1}^{N} P_{{\rm blue},i},
+\end{equation*}
+which is the appropriate soft-count estimator under a fixed external mixture model. This differs from exploratory free-GMM fits, in which the blue fraction is represented by the locally fitted blue-component weight. In the present analysis, we preferred the probability-weighted estimator because it preserves uncertainty in the overlap region between the two color populations and avoids re-fitting poorly constrained component parameters in sparse subsamples.
+
+This choice is both statistically and physically motivated. A hard blue/red classification would impose an arbitrary boundary in a regime where the two populations overlap continuously, while fully free local GMM fits can become unstable for low-richness systems or narrow radial bins. By contrast, \Pblue\ provides a calibrated, continuous measure of blue-subpopulation membership that can be averaged consistently across galaxies, radial bins, and other environmental subsamples. The resulting \psub{f}{b} values therefore trace changes in the relative blue/red mixture without requiring each local sample to independently redefine the underlying color model.
+
+Validation tests using mock catalogs showed that this framework is well behaved in the regimes relevant to the main analysis. In particular, the inferred \Pblue\ values are statistically calibrated, do not generate spurious radial trends in null experiments, and recover injected radial changes in blue fraction with the expected conservative compression caused by overlap between the blue and red Gaussian components. For these reasons, \meanPblue\ was adopted as the fiducial estimator of blue-fraction throughout this work.
+
+% \begin{deluxetable*}{llccccc}
+% \tablecaption{Robustness of the environmental trends in $\Dfb$ under alternative sample and aperture definitions.\label{tab:env_robustness_summary}}
+% \tablehead{
+% \colhead{Metric} & \colhead{Sample} & \colhead{$N$} & \colhead{$\rho$} & \colhead{$p$} & \colhead{Slope} & \colhead{$\Delta_{\rm inner-outer}$}
+% }
+% \startdata
+% Cluster-centric (BCG midpoint) & Fiducial & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}\,(100\,\mathrm{kpc})^{-1}$ & $-0.112$ \\
+%  & High-coverage & 78 & $+0.389$ & $4.37\times10^{-4}$ & $0.089_{-0.025}^{+0.024}\,(100\,\mathrm{kpc})^{-1}$ & $-0.146$ \\
+%  & Bright cut & 93 & $+0.268$ & 0.009 & $0.056_{-0.025}^{+0.026}\,(100\,\mathrm{kpc})^{-1}$ & $-0.093$ \\
+%  & Geometry-only area & 93 & $+0.261$ & 0.012 & $0.064_{-0.023}^{+0.023}\,(100\,\mathrm{kpc})^{-1}$ & $-0.135$ \\
+%  & Weak-correction & 59 & $+0.351$ & 0.006 & $0.089_{-0.036}^{+0.030}\,(100\,\mathrm{kpc})^{-1}$ & $-0.144$ \\
+%  & Smaller aperture & 79 & $+0.400$ & $2.57\times10^{-4}$ & $0.077_{-0.022}^{+0.021}\,(100\,\mathrm{kpc})^{-1}$ & $-0.153$ \\
+%  & Larger aperture & 103 & $+0.157$ & 0.113 & $0.041_{-0.023}^{+0.023}\,(100\,\mathrm{kpc})^{-1}$ & $-0.091$ \\
+% Local GC density & Fiducial & 93 & $-0.441$ & $9.58\times10^{-6}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.130$ \\
+%  & High-coverage & 78 & $-0.509$ & $1.93\times10^{-6}$ & $-0.19_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.155$ \\
+%  & Bright cut & 93 & $-0.449$ & $6.42\times10^{-6}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.114$ \\
+%  & Geometry-only area & 93 & $-0.392$ & $1.04\times10^{-4}$ & $-0.18_{-0.04}^{+0.04}\,\mathrm{dex}^{-1}$ & $+0.138$ \\
+%  & Weak-correction & 59 & $-0.584$ & $1.22\times10^{-6}$ & $-0.24_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.165$ \\
+%  & Smaller aperture & 79 & $-0.605$ & $3.60\times10^{-9}$ & $-0.21_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.155$ \\
+%  & Larger aperture & 103 & $-0.374$ & $9.89\times10^{-5}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.114$ \\
+% BCG tidal proxy & Fiducial & 91 & $-0.263$ & 0.012 & $-0.07_{-0.03}^{+0.03}$ & $+0.111$ \\
+%  & High-coverage & 78 & $-0.386$ & $4.90\times10^{-4}$ & $-0.09_{-0.03}^{+0.03}$ & $+0.147$ \\
+%  & Bright cut & 91 & $-0.263$ & 0.012 & $-0.06_{-0.03}^{+0.03}$ & $+0.092$ \\
+%  & Geometry-only area & 91 & $-0.261$ & 0.013 & $-0.07_{-0.03}^{+0.03}$ & $+0.137$ \\
+%  & Weak-correction & 59 & $-0.412$ & 0.001 & $-0.13_{-0.02}^{+0.03}$ & $+0.142$ \\
+%  & Smaller aperture & 77 & $-0.403$ & $2.79\times10^{-4}$ & $-0.10_{-0.02}^{+0.03}$ & $+0.136$ \\
+%  & Larger aperture & 101 & $-0.120$ & 0.234 & $-0.03_{-0.03}^{+0.03}$ & $+0.095$ \\
+% BCG proximity & Fiducial & 93 & $+0.247$ & 0.017 & $0.064_{-0.031}^{+0.032}\,(100\,\mathrm{kpc})^{-1}$ & $-0.106$ \\
+%  & High-coverage & 78 & $+0.356$ & 0.001 & $0.100_{-0.033}^{+0.030}\,(100\,\mathrm{kpc})^{-1}$ & $-0.147$ \\
+%  & Bright cut & 93 & $+0.252$ & 0.015 & $0.059_{-0.030}^{+0.032}\,(100\,\mathrm{kpc})^{-1}$ & $-0.088$ \\
+%  & Geometry-only area & 93 & $+0.259$ & 0.012 & $0.078_{-0.028}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.138$ \\
+%  & Weak-correction & 59 & $+0.393$ & 0.002 & $0.110_{-0.034}^{+0.036}\,(100\,\mathrm{kpc})^{-1}$ & $-0.131$ \\
+%  & Smaller aperture & 79 & $+0.394$ & $3.33\times10^{-4}$ & $0.089_{-0.027}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.118$ \\
+%  & Larger aperture & 103 & $+0.121$ & 0.223 & $0.040_{-0.028}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.097$ \\
+% \enddata
+% \tablecomments{Columns give the environmental metric, sample definition, number of galaxies, Spearman rank coefficient $\rho$, corresponding $p$-value, bootstrap slope with 68\% confidence interval, and the difference in mean excess between the inner and outer halves of the environmental variable, $\Delta_{\rm inner-outer}$. Slopes for the cluster-centric and BCG-proximity tests are quoted per 100 kpc, slopes for the local GC density test are quoted per dex in $\log_{10}\Sigma_{\rm GC}$, and slopes for the BCG tidal proxy are quoted per unit of the adopted relative proxy, which is reported in arbitrary units.}
+% \end{deluxetable*}
+\begin{table*}[t]
+\centering
+\caption[Results of robustness testing of the environmental trends.]{Results of robustness testing of the environmental trends. Correlations in $\Dfb$ shown under alternative sample and aperture definitions.}
+\label{tab:env_robustness_summary}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{llccccc}
+\doubletoprule
+Metric & Sample & $N$ & $\rho$ & $p$ & Slope & $\Delta_{\rm inner-outer}$ \\
+\midrule
+Cluster-centric (BCG midpoint) & Fiducial & 93 & $+0.270$ & 0.009 & $0.061_{-0.026}^{+0.025}\,(100\,\mathrm{kpc})^{-1}$ & $-0.112$ \\
+ & High-coverage & 78 & $+0.389$ & $4.37\times10^{-4}$ & $0.089_{-0.025}^{+0.024}\,(100\,\mathrm{kpc})^{-1}$ & $-0.146$ \\
+ & Bright cut & 93 & $+0.268$ & 0.009 & $0.056_{-0.025}^{+0.026}\,(100\,\mathrm{kpc})^{-1}$ & $-0.093$ \\
+ & Geometry-only area & 93 & $+0.261$ & 0.012 & $0.064_{-0.023}^{+0.023}\,(100\,\mathrm{kpc})^{-1}$ & $-0.135$ \\
+ & Weak-correction & 59 & $+0.351$ & 0.006 & $0.089_{-0.036}^{+0.030}\,(100\,\mathrm{kpc})^{-1}$ & $-0.144$ \\
+ & Smaller aperture & 79 & $+0.400$ & $2.57\times10^{-4}$ & $0.077_{-0.022}^{+0.021}\,(100\,\mathrm{kpc})^{-1}$ & $-0.153$ \\
+ & Larger aperture & 103 & $+0.157$ & 0.113 & $0.041_{-0.023}^{+0.023}\,(100\,\mathrm{kpc})^{-1}$ & $-0.091$ \\
+\midrule
+Local GC density & Fiducial & 93 & $-0.441$ & $9.58\times10^{-6}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.130$ \\
+ & High-coverage & 78 & $-0.509$ & $1.93\times10^{-6}$ & $-0.19_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.155$ \\
+ & Bright cut & 93 & $-0.449$ & $6.42\times10^{-6}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.114$ \\
+ & Geometry-only area & 93 & $-0.392$ & $1.04\times10^{-4}$ & $-0.18_{-0.04}^{+0.04}\,\mathrm{dex}^{-1}$ & $+0.138$ \\
+ & Weak-correction & 59 & $-0.584$ & $1.22\times10^{-6}$ & $-0.24_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.165$ \\
+ & Smaller aperture & 79 & $-0.605$ & $3.60\times10^{-9}$ & $-0.21_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.155$ \\
+ & Larger aperture & 103 & $-0.374$ & $9.89\times10^{-5}$ & $-0.16_{-0.03}^{+0.03}\,\mathrm{dex}^{-1}$ & $+0.114$ \\
+\midrule
+BCG tidal proxy & Fiducial & 91 & $-0.263$ & 0.012 & $-0.07_{-0.03}^{+0.03}$ & $+0.111$ \\
+ & High-coverage & 78 & $-0.386$ & $4.90\times10^{-4}$ & $-0.09_{-0.03}^{+0.03}$ & $+0.147$ \\
+ & Bright cut & 91 & $-0.263$ & 0.012 & $-0.06_{-0.03}^{+0.03}$ & $+0.092$ \\
+ & Geometry-only area & 91 & $-0.261$ & 0.013 & $-0.07_{-0.03}^{+0.03}$ & $+0.137$ \\
+ & Weak-correction & 59 & $-0.412$ & 0.001 & $-0.13_{-0.02}^{+0.03}$ & $+0.142$ \\
+ & Smaller aperture & 77 & $-0.403$ & $2.79\times10^{-4}$ & $-0.10_{-0.02}^{+0.03}$ & $+0.136$ \\
+ & Larger aperture & 101 & $-0.120$ & 0.234 & $-0.03_{-0.03}^{+0.03}$ & $+0.095$ \\
+\midrule
+BCG proximity & Fiducial & 93 & $+0.247$ & 0.017 & $0.064_{-0.031}^{+0.032}\,(100\,\mathrm{kpc})^{-1}$ & $-0.106$ \\
+ & High-coverage & 78 & $+0.356$ & 0.001 & $0.100_{-0.033}^{+0.030}\,(100\,\mathrm{kpc})^{-1}$ & $-0.147$ \\
+ & Bright cut & 93 & $+0.252$ & 0.015 & $0.059_{-0.030}^{+0.032}\,(100\,\mathrm{kpc})^{-1}$ & $-0.088$ \\
+ & Geometry-only area & 93 & $+0.259$ & 0.012 & $0.078_{-0.028}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.138$ \\
+ & Weak-correction & 59 & $+0.393$ & 0.002 & $0.110_{-0.034}^{+0.036}\,(100\,\mathrm{kpc})^{-1}$ & $-0.131$ \\
+ & Smaller aperture & 79 & $+0.394$ & $3.33\times10^{-4}$ & $0.089_{-0.027}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.118$ \\
+ & Larger aperture & 103 & $+0.121$ & 0.223 & $0.040_{-0.028}^{+0.027}\,(100\,\mathrm{kpc})^{-1}$ & $-0.097$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tablecomments{
+Columns give the environmental metric, sample definition, number of galaxies, Spearman rank coefficient $\rho$, corresponding $p$-value, bootstrap slope with 68\% confidence interval, and the difference in mean excess between the inner and outer halves of the environmental variable, $\Delta_{\rm inner-outer}$.
+Slopes for the cluster-centric and BCG-proximity tests are quoted per 100 kpc, slopes for the local GC density test are quoted per dex in $\log_{10}\Sigma_{\rm GC}$, and slopes for the BCG tidal proxy are quoted per unit of the adopted relative proxy, which is reported in arbitrary units.
+}
+\end{table*}
+
+\subsection*{Appendix D. Environmental Analysis Robustness Tests} \label{app:robustness_tests}
+\addcontentsline{toc}{subsection}{Appendix D. Environmental Analysis Robustness Tests}
+% \section{Environmental Analysis Robustness Tests}\label{app:robustness_tests}
+To assess whether the environmental trends in \Dfb\ are sensitive to analysis choices, we group the validation tests into four categories: spatial support and footprint coverage, photometric depth and completeness, aperture and background-annulus definitions, and sensitivity to the adopted environmental metrics. Together, these tests probe whether the observed correlations are stable against uneven spatial sampling, residual incompleteness at the faint end, reasonable changes in radial selection, and alternative parameterizations of the local and cluster-scale environment.
+
+\subsubsection{Spatial Support and Footprint Coverage}
+\textit{Purpose.} To test whether the observed environmental trends are influenced by incomplete spatial sampling, aperture-edge effects, or irregular HST/ACS footprint coverage.
+
+We evaluated the impact of non-uniform HST/ACS spatial coverage by constructing footprint polygons from the WCS-defined boundaries of each pointing. For each galaxy, we estimated the fractional coverage of both the inner aperture and the background annulus using Monte Carlo sampling. We then repeated the environmental correlation analysis for a restricted sample of galaxies, also used in Appendix~\ref{app:median_gc_gal_color_support_validation}, requiring high fractional coverage in both regions ($\psub{f}{cov}\gtrsim0.8$).
+
+Restricting the sample to systems with high spatial coverage leaves the environmental trends intact and, in some cases, strengthens them. The clearest dependence remains that with local GC density, while the BCG tidal proxy and nearest-BCG distance also retain significant correlations of the expected sign. This indicates that the observed variation in \Dfb\ is not driven by poorly supported regions of the footprint, but reflects a genuine environmental modulation of the globular cluster color mixture. The corresponding rank statistics and fitted slopes are summarized in Table~\ref{tab:env_robustness_summary}, labeled \texttt{High coverage}.
+
+\subsubsection{Photometric Depth and Completeness Sensitivity}
+\textit{Purpose.} To test whether trends are dominated by the faintest, least secure GC measurements, or are artifacts of depth-weighting scheme.
+
+In this study, pointing-dependent depth variations are already incorporated through the effective-area correction. Nevertheless, we retain a bright-cut test as a conservative sensitivity check on the inclusion of the faintest GCs, while assessing depth robustness more directly through coverage-based and effective-area-based tests. To probe residual sensitivity to the lower-completeness regime, we therefore repeated the analysis using a magnitude-limited subsample ($\mathrm{F814W}<26.5$), well above the shallowest completeness limits in the survey. This restriction removes the faintest objects, which are most susceptible to incompleteness effects. This sample is labeled \texttt{Bright cut} in Table~\ref{tab:env_robustness_summary}.
+
+To assess sensitivity to the adopted depth-weighted effective-area correction, we repeated the full analysis using only a geometric footprint correction for the HST pointing coverage. The corresponding results are listed in Table~\ref{tab:env_robustness_summary} under \texttt{Geometry-only area}.
+
+We also repeated the analysis for a restricted subset of galaxies in which the effective-to-geometric area ratio differs from unity by no more than 10\% in either the aperture or the background annulus. This test is intended to assess whether the observed trends are driven primarily by systems requiring the largest depth or completeness corrections. The corresponding results are listed in Table~\ref{tab:env_robustness_summary} under \texttt{Weak-correction}.
+
+The effective-area sensitivity tests indicate that the environmental trends are not driven by the adopted depth-weighting scheme. Replacing the fiducial depth-weighted effective areas with purely geometric aperture and annulus areas leaves the sign, strength, and significance of the correlations largely unchanged for all four environmental metrics. We also repeated the analysis for a weak-correction subset, restricted to galaxies for which the effective-to-geometric area ratios remain close to unity in both the aperture and background annulus. In this case, the same trends persist and generally become stronger. This suggests that the fiducial environmental signal is not an artifact of the completeness correction itself; rather, the galaxies requiring the largest depth corrections appear to add scatter, likely because they are concentrated in the most structurally complex regions of the cluster core.
+
+\subsubsection{Aperture and Background Annulus Definitions}
+\textit{Purpose.} To test whether the result is an artifact of the exact inner radius or background annulus adopted.
+
+Our fiducial inner aperture and annulus sizes of $8\Reff$ and $12$--$20\Reff$ were chosen to be consistent with parameters robustly validated in \citetaliaslinked{Pomeroy_2026a}. Nevertheless, we investigated the sensitivity of the environmental trends to the adopted radial definitions by repeating the analysis with alternative inner apertures and background annuli, including configurations with inner apertures of $6\Reff$ and $10\Reff$, and annuli spanning $9$--$15\Reff$ and $15$--$25\Reff$. For each configuration, we recomputed the GC selections, background-subtracted metrics, and environmental correlations. In the robustness summary, Table~\ref{tab:env_robustness_summary}, these tests are labeled as \texttt{Smaller aperture} and \texttt{Larger aperture}, respectively.
+
+Across all test definitions, we find that the environmental correlations are generally stronger for the smaller aperture/annulus configuration and weaker for the larger one. We interpret this as a concentration-versus-dilution effect, in which a smaller radial definition isolates the more local environmental signal, whereas a larger definition averages over a broader projected area and therefore dilutes the contrast. This behavior is consistent with expectations.
+
+We also find that the raw (non-background corrected) blue-GC fraction excess, $\Delta f_\mathrm{b,raw}$, shows no significant correlation with cluster-centric radius when the same fiducial center is adopted ($\rho=0.07$, $p=0.53$). This suggests the environmental signal is not apparent in the inner-aperture population alone, but emerges only after subtraction of the local surrounding GC population. 
+
+\subsubsection{Environmental Metric and Center-definition Sensitivity}\label{ssec:env_and_center_robustness}
+\textit{Purpose.} To show that the observed signal is associated with the environment itself, rather than with one specific parameterization of the environmental axes.
+
+Sensitivity to the adopted cluster-center definition was already explored in the main text (see Section~\ref{ssec:cluster_centric_test}), where the cluster-centric trend was shown to persist across several physically motivated center choices. Likewise, the environmental trends reported here are not specific to a single metric parametrization: the local GC density relation retains the same sign and interpretation whether expressed in linear or logarithmic form, while the cluster-scale trends remain qualitatively consistent when parameterized relative to either the BCG midpoint or the nearest BCG. Together, these results indicate that the main signal is attached to the underlying environment, rather than to a particular coordinate choice or metric definition.
+
+In addition to cluster-centric measures, we considered local and intermediate-scale environmental tracers, including the surrounding GC surface density and a luminosity-weighted BCG tidal-field proxy. The latter is intended as a relative measure of the local gravitational influence of the two BCGs, analogous in spirit to tidal-strength estimators used more generally in galaxy-environment studies \citep{Muldrew_2012, Argudo-Fernandez_2015}, where the importance of neighboring systems is weighted by luminosity or mass and separation. In this sense, the BCG tidal proxy complements the cluster-centric metrics by probing local structure within the core, rather than position within the global cluster potential.
+
+\subsubsection{Summary of Robustness Tests}
+Across the robustness tests, the strongest and most stable environmental trend remains that with local GC density, which retains the same sign and high formal significance for all tested sample definitions and aperture choices. The cluster-centric trend defined relative to the BCG midpoint, as well as the nearest-BCG proximity trend, also persists under the high-coverage and bright-cut selections and becomes stronger for the smaller-aperture case, although both weaken for the larger-aperture definition. The luminosity-weighted BCG tidal proxy shows the same qualitative behavior, but is somewhat less stable than the density-based trend, becoming insignificant for the largest aperture. Taken together, these tests indicate that the main environmental signal is not driven by footprint coverage, faint-end incompleteness, or a specific radial definition, and that the clearest dependence is consistently that on the local GC density field.
+
+% \begin{figure}[ht]
+%     \centering
+%     \includegraphics[width=1\linewidth]{NGC_4874_in_out_split.png}
+%     \caption[Sensitivity of inner--outer median offset for NGC~4874 to chosen split parameter.]{Sensitivity of inner--outer median offset for NGC~4874 to chosen split parameter.}
+%     \label{fig:NGC_4874_split_sensitivity}
+% \end{figure}
+
+% \subsection{BCG Proximity Split-Radius Sensitivity}
+% % \noindent\textbf{Purpose.} To test whether the illustrative inner--outer contrast on the NGC~4874 side depends sensitively on the adopted split radius.
+
+% In Section~\ref{ssec:BCG_proximity_test}, we illustrated the variation of \Dfb\ with projected distance to the nearest BCG. On the NGC~4874 side, this was shown as a simple inner--outer comparison in \cref{fig:delta_pblue_ngc4874_split}. To assess whether this visualization depends strongly on the adopted radial division, we repeated the calculation over a range of split radii. As shown in \cref{fig:NGC_4874_split_sensitivity}, the inferred inner--outer offset remains negative over the full range tested, with the most stable values occurring for split radii of approximately \qtyrange{1.8}{3.5}{\arcmin} (\(\sim\)\qtyrange{52}{102}{\kilo\parsec} at the distance of Coma). Although the magnitude of the offset becomes somewhat smaller at larger split radii, the sign does not change, indicating that the qualitative contrast is not driven by the precise placement of the radial division.
+% \section{Asymmetry Tests \texorpdfstring{\Pblue}{Pblue} Weighted Analogs}\label{app:asymmetry__Pblue_tests}
+
+\subsection*{Appendix E. Asymmetry Sensitivity to Aperture Radius} \label{app:asymmetry_robustness}
+\addcontentsline{toc}{subsection}{Appendix E. Asymmetry Sensitivity to Aperture Radius}
+% \section{Asymmetry Sensitivity to Aperture Radius}\label{app:asymmetry_robustness}
+\textit{Purpose.} To test whether the asymmetry measurements depend sensitively on the adopted radial scale.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.6\linewidth]{figures/paper 3/asymm_coeff_of_var_all.png}
+    \caption[Coefficient of variation \texorpdfstring{$CV \equiv \sigma/\mu$}{CV sigma/mu} as a function of mean asymmetry strength]{Coefficient of variation $CV \equiv \sigma/\mu$ as a function of mean asymmetry strength. The Rayleigh statistic (black, open symbols) and normalized blue hemispheric asymmetry (blue, filled symbols) are shown as a function of mean asymmetry strength, computed over five aperture radii. Systems with strong asymmetry detections occupy the lower-right region, indicating stable behavior across radii, while weak systems show larger relative scatter consistent with noise. The dashed horizontal line at $CV=0.3$ marks an empirical stability threshold, below which the measured asymmetry remains relatively insensitive to the choice of aperture radius. Although the normalized asymmetry itself is bounded by unity, its coefficient of variation is unbounded and may exceed one for weak, noise-dominated systems.}
+    \label{fig:asymm_coeff_of_var}
+\end{figure}
+
+To assess the sensitivity of the asymmetry measurements to the choice of aperture radius, we repeated the full analysis over five radii spanning \qtyrange{30}{90}{\arcsec} (corresponding to approximately \qtyrange{15}{44}{\kilo\parsec}). For each galaxy, we recomputed both the Rayleigh statistic and the normalized blue hemispheric asymmetry at each radius, and quantified the resulting variation using the coefficient of variation ($CV \equiv \sigma/\mu$).
+
+For galaxies with strong asymmetry detections, both metrics show low fractional variation across apertures. For example, systems such as NGC~4876 and NGC~4883 exhibit $CV\lesssim0.2$ for both the Rayleigh statistic and the normalized asymmetry, indicating stable behavior independent of aperture choice. By contrast, galaxies with weak or insignificant asymmetries display larger relative scatter, consistent with noise-dominated measurements.
+
+\cref{fig:asymm_coeff_of_var} illustrates the relation between mean asymmetry strength and fractional variation for the full galaxy sample. A clear anti-correlation is present, with systems exhibiting stronger asymmetries also showing greater stability across radii. This behavior is reproduced for both the full GC population and the blue subpopulation, although the latter shows somewhat larger scatter owing to smaller effective sample sizes. Importantly, no strongly asymmetric galaxy displays unstable behavior across apertures, and no weak system is artificially stabilized by the normalization procedure. This indicates that the detected asymmetries are not driven by the exact aperture choice, but instead reflect genuine spatial structure in the GC distributions.
+
+Importantly, no strongly asymmetric galaxy displays unstable behavior across apertures, and no weak system is artificially stabilized by the normalization procedure. This demonstrates that our results are not driven by the choice of radius and that the detected asymmetries reflect genuine spatial structure in the GC distributions.
+
+\clearpage
+\section{Chapter Summary}
+
+In this chapter, we used our Coma galaxy and \gls{gc} dataset to investigate whether the color composition of \glspl{gcs} carries a measurable environmental signature. We first showed that median \gls{gc} color relative to host-galaxy color broadly follows the canonical mass--metallicity trend, but found that this diagnostic is too general to isolate specific environmental effects. To probe the color distribution more directly, we defined the diagnostic \Dfb, which traces the blue \gls{gc} fraction excess relative to the cluster-wide mean.
+
+Comparing this diagnostic with environmental metrics spanning multiple physical scales, we found that the strongest correlations are associated with local \gls{gc} density and the \gls{bcg}-related environment, while cluster-centric trends are weaker by comparison. The systems highlighted by each metric are not identical, suggesting that these measures trace related but distinct aspects of the dense-cluster environment rather than a single one-parameter effect. Overall, the modulation of the \gls{gc} color distribution supports a picture of structured local environmental processing, rather than a simple smooth, radially isotropic cluster trend.
+
+As expected, the blue \gls{gc} population provides the clearest signature of environmental influence. This is consistent with the expectation that blue, metal-poor \glspl{gc} are generally more spatially extended and less tightly bound than their red counterparts, making them more vulnerable to stripping, redistribution, and mixing in the dense cluster core. In the next chapter, we bring together the results from this and the preceding chapters to discuss the broader implications for environmental processing, compact stellar systems, and galaxy evolution in the Coma Cluster.
+

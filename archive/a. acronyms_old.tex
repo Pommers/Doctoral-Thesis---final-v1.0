@@ -1,0 +1,16 @@
+% \cleardoublepage
+% \phantomsection
+% \printglossary[
+%     type=\acronymtype,
+%     title={APPENDIX A \\ACRONYMS},
+%     toctitle={Appendix A},
+%     style=twocolfixed,     % or another if you want
+%     nonumberlist
+% ]
+
+\chapter*{Acronyms}
+\addcontentsline{toc}{chapter}{Acronyms}
+
+\begin{multicols}{2}
+  \printglossary[type=\acronymtype, style=twocolfixed, title={}]
+\end{multicols}
